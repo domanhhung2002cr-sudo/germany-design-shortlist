@@ -1381,12 +1381,12 @@ body.drawer-open .state-hud {
   opacity: 0.5;
 }
 
-/* Playbook Sub-Navigation Tabs & Master Roadmap Modules */
-.playbook-subtabs {
+/* Unified Master Timeline Filter Pills & Category Tags */
+.timeline-filter-bar {
   display: flex;
   align-items: center;
   gap: 6px;
-  padding: 5px;
+  padding: 6px;
   background: var(--surface-card);
   border: 1px solid var(--border-subtle);
   border-radius: var(--radius-md);
@@ -1395,51 +1395,237 @@ body.drawer-open .state-hud {
   scrollbar-width: none;
 }
 
-.playbook-subtabs::-webkit-scrollbar {
+.timeline-filter-bar::-webkit-scrollbar {
   display: none;
 }
 
-.playbook-subtab {
+.tl-filter-btn {
   display: inline-flex;
   align-items: center;
-  gap: 8px;
-  padding: 9px 14px;
+  gap: 7px;
+  padding: 7px 12px;
   border: 1px solid transparent;
-  border-radius: var(--radius-sm);
+  border-radius: var(--radius-pill);
   background: transparent;
   color: var(--text-secondary);
   font-family: var(--font-mono);
-  font-size: 10.5px;
+  font-size: 10px;
   font-weight: 500;
   letter-spacing: 0.09em;
   text-transform: uppercase;
   white-space: nowrap;
   cursor: pointer;
-  transition: all 0.2s var(--ease-editorial);
+  transition: all 0.18s var(--ease-editorial);
 }
 
-.playbook-subtab:hover {
+.tl-filter-btn:hover {
   color: var(--text-primary);
-  background: rgba(255, 255, 255, 0.04);
+  background: rgba(255, 255, 255, 0.05);
 }
 
-.playbook-subtab.is-active {
+.tl-filter-btn.is-active {
   background: var(--text-primary);
   color: var(--bg-void);
   font-weight: 600;
 }
 
-.subtab-badge {
-  font-size: 9.5px;
-  padding: 1px 6px;
-  border-radius: var(--radius-pill);
-  background: rgba(255, 255, 255, 0.08);
-  color: var(--text-secondary);
+.tl-filter-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  flex-shrink: 0;
 }
 
-.playbook-subtab.is-active .subtab-badge {
-  background: rgba(7, 8, 10, 0.16);
-  color: var(--bg-void);
+.tl-dot-wish { background: #FDE047; }
+.tl-dot-ielts { background: #38BDF8; }
+.tl-dot-german { background: #FF6B35; }
+.tl-dot-scholarship { background: #FBBF24; }
+.tl-dot-application { background: #5EEAD4; }
+.tl-dot-visa { background: #F43F5E; }
+.tl-dot-flight { background: #A78BFA; }
+
+/* Unified Vertical Master Spine */
+.master-spine {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  position: relative;
+}
+
+.time-block {
+  background: var(--surface-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  transition: border-color 0.2s ease;
+}
+
+.time-block[open] {
+  border-color: var(--border-strong);
+}
+
+.time-block.is-priority-block {
+  border-left: 3px solid #FDE047;
+}
+
+.time-block-summary {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 15px 18px;
+  cursor: pointer;
+  user-select: none;
+}
+
+.time-block-summary::-webkit-details-marker {
+  display: none;
+}
+
+.time-block-summary:hover {
+  background: rgba(255, 255, 255, 0.025);
+}
+
+.time-block-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.time-block-period {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--lang-en);
+}
+
+.time-block.is-priority-block .time-block-period {
+  color: #FEF08A;
+}
+
+.time-block-title {
+  font-size: 16.5px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--text-primary);
+}
+
+.time-block-body {
+  padding: 6px 18px 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.unified-task {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 11px 13px;
+  border-radius: var(--radius-sm);
+  background: rgba(255, 255, 255, 0.022);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-left: 2px solid var(--border-strong);
+  transition: background 0.18s ease, border-color 0.18s ease, opacity 0.2s ease;
+}
+
+.unified-task:hover {
+  background: rgba(255, 255, 255, 0.042);
+  border-color: rgba(255, 255, 255, 0.11);
+}
+
+.unified-task.is-checked {
+  opacity: 0.56;
+  background: rgba(94, 234, 212, 0.028);
+}
+
+.unified-task.cat-ielts { border-left-color: #38BDF8; }
+.unified-task.cat-german { border-left-color: #FF6B35; }
+.unified-task.cat-scholarship { border-left-color: #FBBF24; }
+.unified-task.cat-application { border-left-color: #5EEAD4; }
+.unified-task.cat-visa { border-left-color: #F43F5E; }
+.unified-task.cat-flight { border-left-color: #A78BFA; }
+
+.unified-task-label {
+  display: flex;
+  align-items: flex-start;
+  gap: 11px;
+  cursor: pointer;
+}
+
+.task-badges-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 3px;
+}
+
+.cat-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 1.5px 6px;
+  border-radius: 3px;
+  font-family: var(--font-mono);
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+}
+
+.cat-badge.cat-ielts { background: rgba(56, 189, 248, 0.14); color: #7DD3FC; }
+.cat-badge.cat-german { background: rgba(255, 107, 53, 0.15); color: #FDBA74; }
+.cat-badge.cat-scholarship { background: rgba(251, 191, 36, 0.16); color: #FDE68A; }
+.cat-badge.cat-application { background: rgba(94, 234, 212, 0.14); color: #5EEAD4; }
+.cat-badge.cat-visa { background: rgba(244, 63, 94, 0.16); color: #FDA4AF; }
+.cat-badge.cat-flight { background: rgba(167, 139, 250, 0.16); color: #C4B5FD; }
+
+.date-chip {
+  font-family: var(--font-mono);
+  font-size: 9.5px;
+  letter-spacing: 0.06em;
+  color: var(--text-muted);
+  text-transform: uppercase;
+}
+
+.wish-chip {
+  font-family: var(--font-mono);
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: #FEF08A;
+  padding: 1px 6px;
+  border-radius: 3px;
+  background: rgba(253, 224, 71, 0.13);
+}
+
+.ref-accordions {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.ref-panel {
+  background: var(--surface-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.ref-panel[open] {
+  border-color: var(--border-strong);
+}
+
+.ref-panel-body {
+  padding: 14px 18px 18px;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
 }
 
 /* Priority Wishlist vs Backup Strip */
