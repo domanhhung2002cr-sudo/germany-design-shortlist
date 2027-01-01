@@ -14,7 +14,7 @@
       {
         id: "track-a",
         cls: "track-a",
-        label: "TRACK A // UNI-ASSIST VPD & DUAL-PATH",
+        label: "Track A · uni-assist VPD & Dual-Path",
         fee: "€75 first + €30 add'l",
         desc: "Submit degree + transcripts + APS on uni-assist 6–8 weeks ahead. For KISD, do NOT upload your portfolio to uni-assist — upload it to TH Köln CaMS.",
         schools: [
@@ -28,7 +28,7 @@
       {
         id: "track-b",
         cls: "track-b",
-        label: "TRACK B // STUDIENKOLLEG KONSTANZ",
+        label: "Track B · Studienkolleg Konstanz",
         fee: "FREE (BW State)",
         desc: "Send foreign degree documents to the Foreign Studies Commission of Baden-Württemberg 2–3 months before May 15 / Nov 15, then apply directly to HfG.",
         schools: [
@@ -38,7 +38,7 @@
       {
         id: "track-c",
         cls: "track-c",
-        label: "TRACK C // DIRECT UNIVERSITY PORTALS",
+        label: "Track C · Direct University Portals",
         fee: "Direct Upload",
         desc: "Upload academic credentials, APS & portfolio directly via the university's portals (Pforzheim uses 2 portals for MACD; HM uses HM Portal + NINE).",
         schools: [
@@ -52,7 +52,7 @@
     masterTimeline: [
       {
         id: "block-01",
-        period: "BLOCK 01 // JAN – APR 2027",
+        period: "Block 01 · Jan – Apr 2027",
         title: "Foundation Audit, IELTS 7.5–8.0 Sprint, German A1→A2 & APS Start",
         priorityBlock: true,
         defaultOpen: true,
@@ -121,7 +121,7 @@
       },
       {
         id: "block-02",
-        period: "BLOCK 02 // MAY – SEP 2027",
+        period: "Block 02 · May – Sep 2027",
         title: "German B1 → B2 All-In, APS Completion & DAAD Q2 Live Check",
         priorityBlock: false,
         defaultOpen: true,
@@ -162,7 +162,7 @@
       },
       {
         id: "block-03",
-        period: "BLOCK 03 // OCT – NOV 2027",
+        period: "Block 03 · Oct – Nov 2027",
         title: "★ Full Scholarship Wave (DAAD Autumn 2027) & Recommendation Letters",
         priorityBlock: true,
         defaultOpen: true,
@@ -205,7 +205,7 @@
       },
       {
         id: "block-04",
-        period: "BLOCK 04 // DEC 2027 – FEB 2028",
+        period: "Block 04 · Dec 2027 – Feb 2028",
         title: "German C1 + Digital TestDaF #1, Master Portfolio & Credential Verification",
         priorityBlock: true,
         defaultOpen: true,
@@ -262,7 +262,7 @@
       },
       {
         id: "block-05",
-        period: "BLOCK 05 // MAR – APR 2028",
+        period: "Block 05 · Mar – Apr 2028",
         title: "★ Core WiSe 2028/29 Submission Sprint (KISD, Weimar, Pforzheim MACD)",
         priorityBlock: true,
         defaultOpen: true,
@@ -330,7 +330,7 @@
       },
       {
         id: "block-06",
-        period: "BLOCK 06 // MAY – JUL 2028",
+        period: "Block 06 · May – Jul 2028",
         title: "★ HfG WiSe, ★ Pforzheim MCM, Aptitude Exams, Summer Stipendien & Flight Alerts",
         priorityBlock: false,
         defaultOpen: true,
@@ -393,7 +393,7 @@
       },
       {
         id: "block-07",
-        period: "BLOCK 07 // JUL – SEP 2028",
+        period: "Block 07 · Jul – Sep 2028",
         title: "★ WiSe 2028/29 Visa (VFS), Dorms, KISD Stipendium & Flight Arrival",
         priorityBlock: true,
         defaultOpen: true,
@@ -443,7 +443,7 @@
       },
       {
         id: "block-08",
-        period: "BLOCK 08 // OCT 2028 – JAN 2029",
+        period: "Block 08 · Oct 2028 – Jan 2029",
         title: "★ SoSe 2029 Wave (HM München + HfG SoSe) & Enrolled Scholarships",
         priorityBlock: true,
         defaultOpen: true,
@@ -514,7 +514,7 @@
       },
       {
         id: "block-09",
-        period: "BLOCK 09 // FEB – MAY 2029",
+        period: "Block 09 · Feb – May 2029",
         title: "★ SoSe 2029 Visa, Munich Flight Arrival & HM Deutschlandstipendium",
         priorityBlock: false,
         defaultOpen: true,
@@ -575,11 +575,31 @@
     ]
   };
 
-  const COLORS = {
-    English: "#5EEAD4",
-    German: "#FF6B35",
-    Mixed: "#FBBF24"
-  };
+  function isDarkScheme() {
+    return (
+      typeof window !== "undefined" &&
+      typeof window.matchMedia === "function" &&
+      window.matchMedia("(prefers-color-scheme: dark)").matches
+    );
+  }
+
+  function getThemePalette() {
+    return isDarkScheme()
+      ? {
+          English: "#5EEAD4",
+          German: "#FF6B35",
+          Mixed: "#FBBF24",
+          vpd: "#FF453A",
+          paidRing: "#E5E5EA"
+        }
+      : {
+          English: "#0D9488",
+          German: "#FF6B35",
+          Mixed: "#E08E00",
+          vpd: "#FF3B30",
+          paidRing: "#475569"
+        };
+  }
 
   const STATE_DE_TO_EN = {
     "baden-württemberg": "Baden-Württemberg",
@@ -796,7 +816,7 @@
     state.isEditing = false;
     refreshAllViews();
     renderDrawerContent();
-    showToast("Saved locally · Click EXPORT DATA.JS to download updated file");
+    showToast("Saved locally · Click Export to download updated data.js");
   }
 
   function resetLocalEdits() {
@@ -863,7 +883,8 @@
   }
 
   function getLanguageColor(lang) {
-    return COLORS[lang] || COLORS.German;
+    const palette = getThemePalette();
+    return palette[lang] || palette.German;
   }
 
   function isTBD(value) {
@@ -966,36 +987,36 @@
     return `
       <section class="dossier-stack" aria-label="Full research dossier">
         <div class="section-kicker">
-          <span>RESEARCH DOSSIER // FULL DETAILS</span>
-          <span>00 – 04</span>
+          <span>Research Dossier</span>
+          <span>5 Sections</span>
         </div>
 
         <!-- 0. STUDY PROGRAM OVERVIEW -->
         <details class="dossier-section">
           <summary class="dossier-summary">
-            <span class="dossier-summary-left"><span class="dossier-num">00</span><span>STUDY PROGRAM OVERVIEW</span></span>
+            <span class="dossier-summary-left"><span class="dossier-num">00</span><span>Study Program Overview</span></span>
             <span class="dossier-chevron" aria-hidden="true">+</span>
           </summary>
           <div class="dossier-content">
             ${ov.summary ? `<p class="dossier-lead">${highlightTbdInline(ov.summary)}</p>` : ""}
             <div class="dossier-meta-grid">
               <div class="dossier-meta-box">
-                <span class="dossier-meta-k">INTAKE</span>
+                <span class="dossier-meta-k">Intake</span>
                 <span class="dossier-meta-v">${highlightTbdInline(ov.intake || "TBD")}</span>
               </div>
               <div class="dossier-meta-box">
-                <span class="dossier-meta-k">CREDITS / ECTS</span>
+                <span class="dossier-meta-k">Credits / ECTS</span>
                 <span class="dossier-meta-v">${highlightTbdInline(ov.ects || "TBD")}</span>
               </div>
               <div class="dossier-meta-box is-full">
-                <span class="dossier-meta-k">PREREQUISITES</span>
+                <span class="dossier-meta-k">Prerequisites</span>
                 <span class="dossier-meta-v">${highlightTbdInline(ov.prerequisites || "TBD")}</span>
               </div>
             </div>
             ${
               ov.focusAreas && ov.focusAreas.length
                 ? `<div>
-                    <div class="dossier-sublabel" style="margin-bottom:6px;">CORE FOCUS AREAS</div>
+                    <div class="dossier-sublabel" style="margin-bottom:6px;">Core Focus Areas</div>
                     <div class="focus-pills">
                       ${ov.focusAreas.map((f) => `<span class="focus-pill">${escapeHtml(f)}</span>`).join("")}
                     </div>
@@ -1008,18 +1029,18 @@
         <!-- 1. APPLICATION PROCESS & PROPOSED TIMELINE -->
         <details class="dossier-section">
           <summary class="dossier-summary">
-            <span class="dossier-summary-left"><span class="dossier-num">01</span><span>APPLICATION PROCESS &amp; TIMELINE</span></span>
+            <span class="dossier-summary-left"><span class="dossier-num">01</span><span>Application Process &amp; Timeline</span></span>
             <span class="dossier-chevron" aria-hidden="true">+</span>
           </summary>
           <div class="dossier-content">
             <div class="dossier-meta-box">
-              <span class="dossier-meta-k">ADMISSION MODE</span>
+              <span class="dossier-meta-k">Admission Mode</span>
               <span class="dossier-meta-v">${highlightTbdInline(proc.mode || "TBD")}</span>
             </div>
             ${
               proc.portals && proc.portals.length
                 ? `<div>
-                    <div class="dossier-sublabel" style="margin-bottom:6px;">PORTALS</div>
+                    <div class="dossier-sublabel" style="margin-bottom:6px;">Portals</div>
                     <div class="focus-pills">
                       ${proc.portals.map((p) => `<span class="focus-pill">${highlightTbdInline(p)}</span>`).join("")}
                     </div>
@@ -1029,7 +1050,7 @@
             ${
               proc.steps && proc.steps.length
                 ? `<div>
-                    <div class="dossier-sublabel" style="margin-bottom:6px;">STEP-BY-STEP PROCESS</div>
+                    <div class="dossier-sublabel" style="margin-bottom:6px;">Step-by-Step Process</div>
                     <ul class="dossier-list">
                       ${proc.steps
                         .map((s) => `<li class="${/\bTBD\b/.test(s) ? "has-tbd" : ""}">${highlightTbdInline(s)}</li>`)
@@ -1041,7 +1062,7 @@
             ${
               proc.proposedTimeline && proc.proposedTimeline.length
                 ? `<div>
-                    <div class="dossier-sublabel" style="margin-bottom:8px;">PROPOSED TIMELINE</div>
+                    <div class="dossier-sublabel" style="margin-bottom:8px;">Proposed Timeline</div>
                     <div class="timeline-list">
                       ${proc.proposedTimeline
                         .map(
@@ -1063,7 +1084,7 @@
         <!-- 2. APPLICATION DOCUMENTS -->
         <details class="dossier-section">
           <summary class="dossier-summary">
-            <span class="dossier-summary-left"><span class="dossier-num">02</span><span>APPLICATION DOCUMENTS (${docs.length})</span></span>
+            <span class="dossier-summary-left"><span class="dossier-num">02</span><span>Application Documents (${docs.length})</span></span>
             <span class="dossier-chevron" aria-hidden="true">+</span>
           </summary>
           <div class="dossier-content">
@@ -1078,7 +1099,7 @@
         <!-- 3. SCHOLARSHIP OPPORTUNITIES -->
         <details class="dossier-section">
           <summary class="dossier-summary">
-            <span class="dossier-summary-left"><span class="dossier-num">03</span><span>SCHOLARSHIP OPPORTUNITIES (${scholarships.length})</span></span>
+            <span class="dossier-summary-left"><span class="dossier-num">03</span><span>Scholarship Opportunities (${scholarships.length})</span></span>
             <span class="dossier-chevron" aria-hidden="true">+</span>
           </summary>
           <div class="dossier-content">
@@ -1101,17 +1122,17 @@
         <!-- 4. LIVING EXPENSES BREAKDOWN -->
         <details class="dossier-section">
           <summary class="dossier-summary">
-            <span class="dossier-summary-left"><span class="dossier-num">04</span><span>LIVING EXPENSES &amp; FEES</span></span>
+            <span class="dossier-summary-left"><span class="dossier-num">04</span><span>Living Expenses &amp; Fees</span></span>
             <span class="dossier-chevron" aria-hidden="true">+</span>
           </summary>
           <div class="dossier-content">
             <div class="dossier-meta-grid">
               <div class="dossier-meta-box is-full">
-                <span class="dossier-meta-k">EST. MONTHLY LIVING COST</span>
+                <span class="dossier-meta-k">Est. Monthly Living Cost</span>
                 <span class="dossier-meta-v">${highlightTbdInline(exp.monthlyTotalEstimate || "TBD")}</span>
               </div>
               <div class="dossier-meta-box is-full">
-                <span class="dossier-meta-k">VISA BLOCKED ACCOUNT (SPERRKONTO)</span>
+                <span class="dossier-meta-k">Visa Blocked Account (Sperrkonto)</span>
                 <span class="dossier-meta-v">${highlightTbdInline(exp.visaBlockedAccount || "€992 / month (€11,904 / year)")}</span>
               </div>
             </div>
@@ -1179,9 +1200,9 @@
   function formatBilingualState(rawName) {
     const en = getEnglishStateName(rawName);
     if (en.toLowerCase() === String(rawName).toLowerCase()) {
-      return rawName.toUpperCase();
+      return rawName;
     }
-    return `${String(rawName).toUpperCase()} // ${en.toUpperCase()}`;
+    return `${rawName} · ${en}`;
   }
 
   async function loadGermanyCartography() {
@@ -1385,7 +1406,7 @@
         dom.hoveredState.textContent = formatBilingualState(rawName);
       })
       .on("mouseleave", function () {
-        dom.hoveredState.textContent = "GERMANY // 16 STATES";
+        dom.hoveredState.textContent = "Germany · 16 States";
       })
       .on("click", () => {
         if (state.selectedSchoolId) closeDrawer();
@@ -1548,13 +1569,15 @@
       // Invisible generous touch/click target
       node.append("circle").attr("class", "node-hit-area").attr("r", isMobile ? 22 : 18);
 
+      const palette = getThemePalette();
+
       // Subtle slow pulse ONLY for vpd_required or early_deadline
       if (pulse && isVisible) {
         node
           .append("circle")
           .attr("class", "node-pulse-ring")
           .attr("r", multi ? 13 : 9.5)
-          .attr("stroke", school.vpd_required ? "#F43F5E" : color);
+          .attr("stroke", school.vpd_required ? palette.vpd : color);
       }
 
       // Double concentric ring when courses.length > 1
@@ -1582,7 +1605,7 @@
           .append("circle")
           .attr("class", "node-paid-ring")
           .attr("r", multi ? 19 : 12.5)
-          .attr("stroke", "#E2E8F0")
+          .attr("stroke", palette.paidRing)
           .attr("stroke-opacity", 0.82);
       }
 
@@ -1609,10 +1632,10 @@
 
     if (entering) {
       dom.coordReadout.textContent = formatCoords(school.lat, school.lng);
-      dom.hoveredState.textContent = school.state.toUpperCase();
+      dom.hoveredState.textContent = school.state;
       showTooltip(school, event);
     } else {
-      dom.hoveredState.textContent = "GERMANY // 16 STATES";
+      dom.hoveredState.textContent = "Germany · 16 States";
       hideTooltip();
     }
   }
@@ -1629,14 +1652,14 @@
       <div class="tooltip-eyebrow">${escapeHtml(school.location)}</div>
       <div class="tooltip-title">${escapeHtml(school.university)}</div>
       <div class="tooltip-row">
-        <span>${school.courses.length} ${school.courses.length > 1 ? "COURSES" : "COURSE"} · ${escapeHtml(lang.toUpperCase())}</span>
-        <span>${escapeHtml(primaryCourse.duration.label.split(" ")[0])} SEM</span>
+        <span>${school.courses.length} ${school.courses.length > 1 ? "Courses" : "Course"} · ${escapeHtml(lang)}</span>
+        <span>${escapeHtml(primaryCourse.duration.label.split(" ")[0])} sem</span>
       </div>
       <div class="tooltip-row">
-        <span>${hasPaidTuition(school) ? "TUITION" : "CONTRIB."}</span>
+        <span>${hasPaidTuition(school) ? "Tuition" : "Semester Fee"}</span>
         <span>${escapeHtml(feePreview.length > 22 ? feePreview.slice(0, 22) + "…" : feePreview)}</span>
       </div>
-      <div class="tooltip-hint">CLICK TO OPEN DOSSIER →</div>
+      <div class="tooltip-hint">Open dossier →</div>
     `;
     dom.mapTooltip.hidden = false;
     moveTooltip(event);
@@ -1674,8 +1697,8 @@
     if (!filtered.length) {
       dom.cardsGrid.innerHTML = `
         <div class="empty-state">
-          <div class="empty-state-title">NO UNIVERSITIES MATCH THIS FILTER</div>
-          <p>Switch back to ALL or adjust your filter selection.</p>
+          <div class="empty-state-title">No universities match this filter</div>
+          <p>Switch back to All or adjust your filter selection.</p>
         </div>
       `;
       return;
@@ -1696,7 +1719,7 @@
           badges.push(`<span class="tag-pill tag-backup">Backup</span>`);
         }
         badges.push(
-          `<span class="tag-pill ${lang === "English" ? "tag-en" : "tag-de"}">${escapeHtml(lang)}</span>`
+          `<span class="tag-pill ${lang === "English" ? "tag-en" : lang === "Mixed" ? "tag-mixed" : "tag-de"}">${escapeHtml(lang)}</span>`
         );
         if (multi) {
           badges.push(`<span class="tag-pill tag-multi">${school.courses.length} Courses</span>`);
@@ -1735,7 +1758,7 @@
             <div class="card-top">
               <div>
                 <div class="card-eyebrow">
-                  <span class="card-lang-dot" style="background:${color}; box-shadow: 0 0 8px ${color};"></span>
+                  <span class="card-lang-dot" style="background:${color};"></span>
                   <span>${escapeHtml(school.location)}</span>
                 </div>
                 <h3 class="card-title">${escapeHtml(school.university)}</h3>
@@ -1825,7 +1848,7 @@
     const course = school.courses[courseIndex];
     const lang = getPrimaryLanguage(school);
 
-    dom.drawerCoords.textContent = `${formatCoords(school.lat, school.lng)} · ${school.state.toUpperCase()}`;
+    dom.drawerCoords.textContent = `${formatCoords(school.lat, school.lng)} · ${school.state}`;
     dom.drawerTitle.textContent = school.university;
     dom.drawerLocation.textContent = `${school.location} · ${school.types.join(" / ")}`;
 
@@ -1837,7 +1860,7 @@
       badgeList.push(`<span class="tag-pill tag-backup">Backup</span>`);
     }
     badgeList.push(
-      `<span class="tag-pill ${lang === "English" ? "tag-en" : "tag-de"}">${escapeHtml(course.language)}</span>`
+      `<span class="tag-pill ${lang === "English" ? "tag-en" : lang === "Mixed" ? "tag-mixed" : "tag-de"}">${escapeHtml(course.language)}</span>`
     );
     if (school.courses.length > 1) {
       badgeList.push(`<span class="tag-pill tag-multi">${school.courses.length} Courses Nested</span>`);
@@ -1866,7 +1889,7 @@
             aria-selected="${i === courseIndex}"
             data-course-index="${i}"
           >
-            <span class="course-tab-index">0${i + 1} // ${escapeHtml(c.degree)}</span>
+            <span class="course-tab-index">0${i + 1} · ${escapeHtml(c.degree)}</span>
             <span class="course-tab-name">${escapeHtml(c.shortLabel || c.courseName)}</span>
           </button>
         `
@@ -1894,7 +1917,7 @@
     const editorBlock = state.isEditing
       ? `
       <form class="inline-editor" id="inline-edit-form">
-        <div class="editor-title">QUICK EDIT // FILL TBD OR UPDATE NOTES</div>
+        <div class="editor-title">Quick Edit · Fill TBD or Update Notes</div>
         <div class="editor-field">
           <label for="edit-tuition">Tuition Fee (Học phí)</label>
           <input type="text" id="edit-tuition" value="${escapeHtml(course.fee.tuitionFee)}" placeholder="e.g. €0 / Free or €1,500 / semester" />
@@ -1930,8 +1953,8 @@
           <textarea id="edit-note-deadline" rows="2">${escapeHtml(course.notesVi?.deadline || "")}</textarea>
         </div>
         <div class="editor-actions">
-          <button type="submit" class="btn-primary" style="flex:1;">SAVE CHANGES</button>
-          <button type="button" class="btn-secondary" id="cancel-edit-btn">CANCEL</button>
+          <button type="submit" class="btn-primary" style="flex:1;">Save Changes</button>
+          <button type="button" class="btn-secondary" id="cancel-edit-btn">Cancel</button>
         </div>
       </form>
       `
@@ -1944,7 +1967,7 @@
           <h3 class="program-name">${escapeHtml(course.courseName)}</h3>
         </div>
         <button type="button" class="edit-toggle-btn${state.isEditing ? " is-active" : ""}" id="toggle-edit-btn">
-          <span>${state.isEditing ? "CLOSE EDIT" : "EDIT TBD"}</span>
+          <span>${state.isEditing ? "Done" : "Edit TBD"}</span>
         </button>
       </div>
 
@@ -1952,20 +1975,20 @@
 
       <div class="spec-grid">
         <div class="spec-card">
-          <div class="spec-label"><span>DURATION</span></div>
+          <div class="spec-label"><span>Duration</span></div>
           <div class="spec-value">${escapeHtml(course.duration.semesters)} Semesters</div>
           <div class="spec-sub">${escapeHtml(course.duration.years)} ${course.duration.years === 1 ? "Year" : "Years"}</div>
         </div>
 
         <div class="spec-card">
-          <div class="spec-label"><span>LANGUAGE &amp; MODEL</span></div>
+          <div class="spec-label"><span>Language &amp; Model</span></div>
           <div class="spec-value">${escapeHtml(course.language)}</div>
           <div class="spec-sub">${escapeHtml(course.model.join(" · "))}</div>
         </div>
 
         <div class="spec-card${tuitionIsTbd ? " is-tbd" : ""}">
           <div class="spec-label">
-            <span>TUITION FEE</span>
+            <span>Tuition Fee</span>
             ${tuitionIsTbd ? '<span class="tbd-badge">TBD</span>' : ""}
           </div>
           <div class="spec-value">${tuitionIsTbd ? "To be confirmed" : escapeHtml(course.fee.tuitionFee)}</div>
@@ -1974,7 +1997,7 @@
 
         <div class="spec-card${contribIsTbd ? " is-tbd" : ""}">
           <div class="spec-label">
-            <span>SEMESTER CONTRIB.</span>
+            <span>Semester Fee</span>
             ${contribIsTbd ? '<span class="tbd-badge">TBD</span>' : ""}
           </div>
           <div class="spec-value">${contribIsTbd ? "To be confirmed" : escapeHtml(course.fee.semesterContribution)}</div>
@@ -1983,31 +2006,31 @@
 
         <div class="spec-card is-full${dateIsTbd ? " is-tbd" : ""}">
           <div class="spec-label">
-            <span>KEY DATE // APPLICATION DEADLINE</span>
+            <span>Key Date · Application Deadline</span>
             ${dateIsTbd ? '<span class="tbd-badge">TBD</span>' : ""}
           </div>
-          <div class="spec-value">${dateIsTbd ? "Chưa có deadline — bấm EDIT TBD để bổ sung" : linkifyText(course.keyDate)}</div>
+          <div class="spec-value">${dateIsTbd ? "Chưa có deadline — bấm Edit TBD để bổ sung" : linkifyText(course.keyDate)}</div>
         </div>
       </div>
 
       <section class="vi-section" aria-label="Vietnamese notes">
         <div class="section-kicker">
-          <span>GHI CHÚ TIẾNG VIỆT // VI BRIEF</span>
+          <span>Ghi chú tiếng Việt · VI Brief</span>
           <span>EN + VI</span>
         </div>
 
         <div class="vi-note-card note-tuition">
-          <span class="vi-note-label">HỌC PHÍ &amp; CHI PHÍ</span>
+          <span class="vi-note-label">Học phí &amp; Chi phí</span>
           <p class="vi-note-text">${escapeHtml(course.notesVi?.tuition || "Chưa có ghi chú.")}</p>
         </div>
 
         <div class="vi-note-card note-req">
-          <span class="vi-note-label">YÊU CẦU &amp; HỒ SƠ (VPD / PORTFOLIO)</span>
+          <span class="vi-note-label">Yêu cầu &amp; Hồ sơ (VPD / Portfolio)</span>
           <p class="vi-note-text">${escapeHtml(course.notesVi?.requirements || "Chưa có ghi chú.")}</p>
         </div>
 
         <div class="vi-note-card note-deadline">
-          <span class="vi-note-label">MỐC THỜI GIAN &amp; LƯU Ý</span>
+          <span class="vi-note-label">Mốc thời gian &amp; Lưu ý</span>
           <p class="vi-note-text">${escapeHtml(course.notesVi?.deadline || "Chưa có ghi chú.")}</p>
         </div>
       </section>
@@ -2016,13 +2039,13 @@
 
       <div class="drawer-actions">
         <a href="${escapeHtml(course.officialLink)}" target="_blank" rel="noopener noreferrer" class="btn-primary">
-          <span>OFFICIAL PROGRAM PAGE</span>
+          <span>Official Program Page</span>
           <span aria-hidden="true">↗</span>
         </a>
         ${
           course.instagramAccount
             ? `<a href="${escapeHtml(course.instagramAccount)}" target="_blank" rel="noopener noreferrer" class="btn-secondary">
-                <span>DEPARTMENT INSTAGRAM</span>
+                <span>Department Instagram</span>
                 <span aria-hidden="true">↗</span>
               </a>`
             : ""
@@ -2078,74 +2101,101 @@
   }
 
   /* ========================================================================
-     MOBILE DRAGGABLE BOTTOM SHEET GESTURES
+     MOBILE FLUID BOTTOM SHEET GESTURES (APPLE WWDC RUBBER-BAND + PROJECTION)
      ======================================================================== */
+
+  function rubberband(overshoot, dim, coeff = 0.55) {
+    return (1 - 1 / ((overshoot * coeff) / dim + 1)) * dim;
+  }
+
+  function projectMomentum(velocityPxPerSec, decelerationRate = 0.998) {
+    return (velocityPxPerSec / 1000) * decelerationRate / (1 - decelerationRate);
+  }
 
   function initBottomSheetDrag() {
     let startY = 0;
     let deltaY = 0;
     let isDragging = false;
+    let activePointerId = null;
+    let samples = [];
 
-    const onStart = (clientY) => {
-      if (window.innerWidth >= 768 || !dom.drawer.classList.contains("is-open")) return;
-      isDragging = true;
-      startY = clientY;
-      deltaY = 0;
-      dom.drawer.classList.add("is-dragging");
-    };
-
-    const onMove = (clientY) => {
-      if (!isDragging) return;
-      deltaY = clientY - startY;
-      if (deltaY > 0) {
-        dom.drawer.style.transform = `translateY(${deltaY}px)`;
-      } else {
-        // Gentle upward resistance before snapping to expanded
-        dom.drawer.style.transform = `translateY(${Math.max(deltaY * 0.25, -40)}px)`;
+    const recordSample = (y, t) => {
+      samples.push({ y, t });
+      const cutoff = t - 100;
+      while (samples.length > 2 && samples[0].t < cutoff) {
+        samples.shift();
       }
     };
 
-    const onEnd = () => {
+    const computeVelocity = () => {
+      if (samples.length < 2) return 0;
+      const first = samples[0];
+      const last = samples[samples.length - 1];
+      const dt = (last.t - first.t) / 1000;
+      return dt > 0.004 ? (last.y - first.y) / dt : 0;
+    };
+
+    const endDrag = () => {
       if (!isDragging) return;
       isDragging = false;
+      activePointerId = null;
+
+      const velocity = computeVelocity();
+      const projectedDelta = deltaY + projectMomentum(velocity, 0.998) * 0.18;
+
       dom.drawer.classList.remove("is-dragging");
       dom.drawer.style.transform = "";
 
-      if (deltaY > 95) {
-        if (dom.drawer.classList.contains("is-expanded")) {
+      if (projectedDelta > 110 || velocity > 720) {
+        if (dom.drawer.classList.contains("is-expanded") && velocity < 1300) {
           dom.drawer.classList.remove("is-expanded");
         } else {
           closeDrawer();
         }
-      } else if (deltaY < -55) {
+      } else if (projectedDelta < -65 || velocity < -620) {
         dom.drawer.classList.add("is-expanded");
       }
+
+      samples = [];
     };
 
-    // Touch events on grab handle
-    dom.sheetHandleZone.addEventListener(
-      "touchstart",
-      (e) => onStart(e.touches[0].clientY),
-      { passive: true }
-    );
-    window.addEventListener(
-      "touchmove",
-      (e) => {
-        if (isDragging) onMove(e.touches[0].clientY);
-      },
-      { passive: true }
-    );
-    window.addEventListener("touchend", onEnd);
+    dom.sheetHandleZone.addEventListener("pointerdown", (e) => {
+      if (window.innerWidth >= 768 || !dom.drawer.classList.contains("is-open")) return;
+      isDragging = true;
+      activePointerId = e.pointerId;
+      startY = e.clientY;
+      deltaY = 0;
+      samples = [];
+      recordSample(e.clientY, e.timeStamp);
+      dom.drawer.classList.add("is-dragging");
+      try {
+        dom.sheetHandleZone.setPointerCapture(e.pointerId);
+      } catch (_) {
+        // ignore if unsupported
+      }
+    });
 
-    // Mouse drag support for mobile preview testing
-    dom.sheetHandleZone.addEventListener("mousedown", (e) => {
-      e.preventDefault();
-      onStart(e.clientY);
+    dom.sheetHandleZone.addEventListener("pointermove", (e) => {
+      if (!isDragging || e.pointerId !== activePointerId) return;
+      deltaY = e.clientY - startY;
+      recordSample(e.clientY, e.timeStamp);
+
+      if (deltaY > 0) {
+        dom.drawer.style.transform = `translateY(${deltaY.toFixed(1)}px)`;
+      } else {
+        const sheetHeight = dom.drawer.getBoundingClientRect().height || 520;
+        const resisted = -rubberband(Math.abs(deltaY), sheetHeight * 0.35, 0.55);
+        dom.drawer.style.transform = `translateY(${resisted.toFixed(1)}px)`;
+      }
     });
-    window.addEventListener("mousemove", (e) => {
-      if (isDragging) onMove(e.clientY);
+
+    dom.sheetHandleZone.addEventListener("pointerup", (e) => {
+      if (e.pointerId === activePointerId) endDrag();
     });
-    window.addEventListener("mouseup", onEnd);
+
+    dom.sheetHandleZone.addEventListener("pointercancel", (e) => {
+      if (e.pointerId === activePointerId) endDrag();
+    });
   }
 
   /* ========================================================================
@@ -2182,11 +2232,11 @@
 
     const CAT_LABELS = {
       ielts: "IELTS",
-      german: "GERMAN",
-      scholarship: "SCHOLARSHIP",
-      application: "APPLICATION",
-      visa: "VISA",
-      flight: "FLIGHT"
+      german: "German",
+      scholarship: "Scholarship",
+      application: "Application",
+      visa: "Visa",
+      flight: "Flight"
     };
 
     const allItems = PLAYBOOK_DATA.masterTimeline.flatMap((b) => b.items);
@@ -2215,14 +2265,14 @@
     };
 
     const filters = [
-      { key: "all", label: `ALL (${totalCount})`, dot: "" },
-      { key: "wishlist", label: "★ WISHLIST ONLY", dot: "tl-dot-wish" },
+      { key: "all", label: `All (${totalCount})`, dot: "" },
+      { key: "wishlist", label: "★ Wishlist", dot: "tl-dot-wish" },
       { key: "ielts", label: "IELTS", dot: "tl-dot-ielts" },
-      { key: "german", label: "GERMAN", dot: "tl-dot-german" },
-      { key: "scholarship", label: "SCHOLARSHIPS", dot: "tl-dot-scholarship" },
-      { key: "application", label: "APPLICATIONS", dot: "tl-dot-application" },
-      { key: "visa", label: "VISA", dot: "tl-dot-visa" },
-      { key: "flight", label: "FLIGHTS", dot: "tl-dot-flight" }
+      { key: "german", label: "German", dot: "tl-dot-german" },
+      { key: "scholarship", label: "Scholarships", dot: "tl-dot-scholarship" },
+      { key: "application", label: "Applications", dot: "tl-dot-application" },
+      { key: "visa", label: "Visa", dot: "tl-dot-visa" },
+      { key: "flight", label: "Flights", dot: "tl-dot-flight" }
     ];
 
     const blocksHtml = PLAYBOOK_DATA.masterTimeline
@@ -2263,7 +2313,7 @@
                     <span class="task-badges-row">
                       <span class="cat-badge cat-${escapeHtml(item.cat)}">${escapeHtml(CAT_LABELS[item.cat] || item.cat)}</span>
                       <span class="date-chip">${escapeHtml(item.date)}</span>
-                      ${item.wishlist ? '<span class="wish-chip">★ WISHLIST</span>' : ""}
+                      ${item.wishlist ? '<span class="wish-chip">★ Wishlist</span>' : ""}
                     </span>
                     <span class="task-title">${highlightTbdInline(item.title)}</span>
                     <span class="task-detail">${highlightTbdInline(item.detail)}</span>
@@ -2336,15 +2386,15 @@
     dom.playbookRoot.innerHTML = `
       <header class="playbook-hero">
         <div>
-          <div class="playbook-eyebrow">ONE UNIFIED MASTER TIMELINE // JAN 2027 → MAY 2029</div>
-          <h2 class="playbook-title">GERMANY M.A. DESIGN — MERGED ROADMAP</h2>
+          <div class="playbook-eyebrow">Unified Master Timeline · Jan 2027 – May 2029</div>
+          <h2 class="playbook-title">Germany M.A. Design Roadmap</h2>
           <p class="playbook-subtitle">
             All 6 tracks merged chronologically into 9 time blocks — IELTS 7.5–8.0, German A0→TestDaF 4, DAAD &amp; Deutschlandstipendium, ★ Top 5 Wishlist Applications, VFS Visa &amp; Flights. Check off items as you go (auto-saved locally).
           </p>
         </div>
         <div class="playbook-progress-box">
           <div class="playbook-progress-meta">
-            <span>${String(doneCount).padStart(2, "0")} / ${totalCount} MILESTONES DONE</span>
+            <span>${doneCount} / ${totalCount} milestones done</span>
             <span class="playbook-progress-pct">${pct}%</span>
           </div>
           <div class="playbook-progress-track">
@@ -2364,8 +2414,8 @@
       <section class="priority-strip" aria-label="Wishlist priority tiers">
         <div class="priority-box is-wishlist">
           <div class="priority-box-head">
-            <span>★ TOP 5 WISHLIST (PRIORITY TIER 1 · 6 PROGRAMS)</span>
-            <span>WISE 2028/29 + SOSE 2029</span>
+            <span>★ Top 5 Wishlist · 6 Programs</span>
+            <span>WiSe 2028/29 + SoSe 2029</span>
           </div>
           <div class="school-jump-row">
             ${wishlistSchools
@@ -2378,8 +2428,8 @@
         </div>
         <div class="priority-box">
           <div class="priority-box-head">
-            <span>BACKUP SCHOOLS (TIER 2 · 4 PROGRAMS)</span>
-            <span>ALL TUITION-FREE</span>
+            <span>Backup Schools · 4 Programs</span>
+            <span>All Tuition-Free</span>
           </div>
           <div class="school-jump-row">
             ${backupSchools
@@ -2411,14 +2461,14 @@
 
       <section class="ref-accordions" aria-label="Quick reference tools">
         <div class="playbook-block-kicker">
-          <span>QUICK REFERENCE TOOLBOX // EXPAND WHEN NEEDED</span>
-          <span>ROUTERS · AIRPORTS · MATRIX</span>
+          <span>Quick Reference Toolbox</span>
+          <span>Routers · Airports · Matrix</span>
         </div>
 
         <details class="ref-panel" data-ref-id="ref-tracks"${openRefs.has("ref-tracks") ? " open" : ""}>
           <summary class="time-block-summary">
             <div class="time-block-meta">
-              <span class="time-block-period">REF 01 // CREDENTIAL VERIFICATION</span>
+              <span class="time-block-period">Reference 01 · Credential Verification</span>
               <span class="time-block-title">3-Track Portal Router (uni-assist vs. Konstanz vs. Direct)</span>
             </div>
             <span class="dossier-chevron" aria-hidden="true">+</span>
@@ -2431,13 +2481,13 @@
         <details class="ref-panel" data-ref-id="ref-ielts-airports"${openRefs.has("ref-ielts-airports") ? " open" : ""}>
           <summary class="time-block-summary">
             <div class="time-block-meta">
-              <span class="time-block-period">REF 02 // SCORE MATH &amp; ARRIVAL</span>
+              <span class="time-block-period">Reference 02 · Score Math &amp; Arrival</span>
               <span class="time-block-title">IELTS Band 8.0 Target Breakdown &amp; ★ Top 5 Wishlist Airports</span>
             </div>
             <span class="dossier-chevron" aria-hidden="true">+</span>
           </summary>
           <div class="ref-panel-body">
-            <div class="dossier-sublabel">IELTS BAND 8.0 MATH (LEVERAGING YOUR EF SET C2 LISTENING &amp; READING)</div>
+            <div class="dossier-sublabel">IELTS Band 8.0 Math (leveraging EF SET C2 Listening &amp; Reading)</div>
             <div class="band-math-grid">
               ${PLAYBOOK_DATA.ieltsBands
                 .map(
@@ -2450,7 +2500,7 @@
                 )
                 .join("")}
             </div>
-            <div class="dossier-sublabel" style="margin-top:4px;">BEST DESTINATION AIRPORTS FOR YOUR ★ TOP 5 WISHLIST</div>
+            <div class="dossier-sublabel" style="margin-top:4px;">Best Destination Airports for ★ Top 5 Wishlist</div>
             <div class="airport-grid">
               ${PLAYBOOK_DATA.airports
                 .map(
@@ -2470,7 +2520,7 @@
         <details class="ref-panel" data-ref-id="ref-matrix"${openRefs.has("ref-matrix") ? " open" : ""}>
           <summary class="time-block-summary">
             <div class="time-block-meta">
-              <span class="time-block-period">REF 03 // 10 PROGRAMS</span>
+              <span class="time-block-period">Reference 03 · 10 Programs</span>
               <span class="time-block-title">Quick-Reference Document Matrix (★ Top 5 Wishlist First)</span>
             </div>
             <span class="dossier-chevron" aria-hidden="true">+</span>
@@ -2565,8 +2615,7 @@
 
     const visibleSchools = getFilteredSchools();
     const visibleCourses = visibleSchools.reduce((sum, s) => sum + s.courses.length, 0);
-    const pad2 = (n) => String(n).padStart(2, "0");
-    dom.visibleCount.textContent = `${pad2(visibleSchools.length)} UNIVERSITIES · ${pad2(visibleCourses)} COURSES`;
+    dom.visibleCount.textContent = `${visibleSchools.length} ${visibleSchools.length === 1 ? "University" : "Universities"} · ${visibleCourses} ${visibleCourses === 1 ? "Course" : "Courses"}`;
   }
 
   function updateUnsavedIndicator() {
@@ -2673,6 +2722,20 @@
       }, 120);
     });
 
+    // Live system Light / Dark appearance sync for SVG map & card dots
+    if (typeof window.matchMedia === "function") {
+      const darkMedia = window.matchMedia("(prefers-color-scheme: dark)");
+      const onThemeChange = () => {
+        if (state.activeView === "map") renderMap();
+        renderListView();
+      };
+      if (typeof darkMedia.addEventListener === "function") {
+        darkMedia.addEventListener("change", onThemeChange);
+      } else if (typeof darkMedia.addListener === "function") {
+        darkMedia.addListener(onThemeChange);
+      }
+    }
+
     initBottomSheetDrag();
   }
 
@@ -2690,7 +2753,7 @@
 
     if (typeof d3 === "undefined") {
       dom.mapStatus.innerHTML =
-        '<span>D3.JS CDN UNAVAILABLE OFFLINE · SWITCH TO LIST OR PLAYBOOK VIEW</span>';
+        '<span>D3.js CDN unavailable offline · Switch to List or Playbook view</span>';
       renderListView();
       return;
     }
