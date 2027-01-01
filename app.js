@@ -335,17 +335,288 @@
       }
     ],
     matrix: [
-      { id: "bauhaus-weimar", courseIndex: 0, name: "Bauhaus Weimar · Visual Comm", aps: "Yes", verify: "uni-assist", lang: "DE (DSH-2 / TestDaF 4)", portfolio: "Yes", outline: "Yes (Topic Outline)", motivation: "—", rec: "—", exam: "Aptitude Test" },
-      { id: "haw-hamburg", courseIndex: 0, name: "HAW Hamburg · Comm Design", aps: "Yes", verify: "uni-assist VPD", lang: "DE C1", portfolio: "Yes (+ Authorship)", outline: "In Letter of Intent", motivation: "Letter of Intent", rec: "—", exam: "Interviews (Jun 1–3)" },
-      { id: "hs-hannover", courseIndex: 0, name: "HS Hannover · Design & Media", aps: "Yes", verify: "Verify uni-assist (TBD)", lang: "DE (TBD)", portfolio: "Yes", outline: "Yes (Thesis Synopsis)", motivation: "Yes", rec: "Optional", exam: "NC Faculty Review" },
-      { id: "hsbi-bielefeld", courseIndex: 0, name: "HSBI Bielefeld · Design", aps: "Yes", verify: "uni-assist VPD", lang: "DE (TBD)", portfolio: "Yes", outline: "Yes (Exposé)", motivation: "Yes", rec: "—", exam: "Feststellungsverfahren" },
-      { id: "hs-pforzheim", courseIndex: 0, name: "HS Pforzheim · MACD", aps: "Yes", verify: "Direct (2 portals)", lang: "DE (DSH-2 / TestDaF >16 / C2)", portfolio: "Yes (2nd portal)", outline: "—", motivation: "Verify (TBD)", rec: "Yes", exam: "Internal Test" },
-      { id: "hs-pforzheim", courseIndex: 1, name: "HS Pforzheim · MCM", aps: "Yes", verify: "Direct (campus)", lang: "DE C1 + EN B2", portfolio: "Verify (TBD)", outline: "—", motivation: "Yes", rec: "—", exam: "Verify (TBD)" },
-      { id: "hfg-schwaebisch-gmuend", courseIndex: 0, name: "HfG Gmünd · Strategic Design", aps: "Verify (TBD)", verify: "Studienkolleg Konstanz", lang: "DE (DSH-2 / TestDaF 4)", portfolio: "Yes", outline: "Yes (<=500w Skizze)", motivation: "Optional (1 A4)", rec: "—", exam: "Interview (~3 wks)" },
-      { id: "tha-augsburg", courseIndex: 0, name: "TH Augsburg · Identity Design", aps: "Yes", verify: "uni-assist VPD", lang: "DE (TBD)", portfolio: "Yes", outline: "—", motivation: "Yes (Bewerbung)", rec: "—", exam: "Colloquium (July)" },
-      { id: "hm-muenchen", courseIndex: 0, name: "HM München · Design Research", aps: "Verify (TBD)", verify: "Verify VPD (TBD)", lang: "DE (DSH-2 / TestDaF-3)", portfolio: "Yes (via NINE)", outline: "—", motivation: "—", rec: "—", exam: "Interview" },
-      { id: "th-koeln-kisd", courseIndex: 0, name: "TH Köln (KISD) · Integrated Design", aps: "Yes", verify: "uni-assist + CaMS", lang: "EN (TOEFL >=72 / IELTS)", portfolio: "Yes (CaMS only)", outline: "In Letter of Intent", motivation: "Letter of Intent", rec: "Yes (>=1)", exam: "Verify (TBD)" }
-    ]
+      { id: "th-koeln-kisd", courseIndex: 0, priority: "wishlist", name: "★ TH Köln (KISD) · Integrated Design", aps: "Yes", verify: "uni-assist + CaMS", lang: "EN (IELTS >=6.0 / TOEFL >=72)", portfolio: "Yes (CaMS only)", outline: "In Letter of Intent", motivation: "Letter of Intent", rec: "Yes (>=1)", exam: "Verify (TBD)" },
+      { id: "bauhaus-weimar", courseIndex: 0, priority: "wishlist", name: "★ Bauhaus Weimar · Visual Comm", aps: "Yes", verify: "uni-assist", lang: "DE (DSH-2 / TestDaF 4)", portfolio: "Yes", outline: "Yes (Topic Outline)", motivation: "—", rec: "—", exam: "Aptitude Test" },
+      { id: "hs-pforzheim", courseIndex: 0, priority: "wishlist", name: "★ HS Pforzheim · MACD", aps: "Yes", verify: "Direct (2 portals)", lang: "DE (DSH-2 / TestDaF >16 / C2)", portfolio: "Yes (2nd portal)", outline: "—", motivation: "Verify (TBD)", rec: "Yes", exam: "Internal Test" },
+      { id: "hs-pforzheim", courseIndex: 1, priority: "wishlist", name: "★ HS Pforzheim · MCM", aps: "Yes", verify: "Direct (campus)", lang: "DE C1 + EN B2", portfolio: "Verify (TBD)", outline: "—", motivation: "Yes", rec: "—", exam: "Verify (TBD)" },
+      { id: "hfg-schwaebisch-gmuend", courseIndex: 0, priority: "wishlist", name: "★ HfG Gmünd · Strategic Design", aps: "Verify (TBD)", verify: "Studienkolleg Konstanz", lang: "DE (DSH-2 / TestDaF 4)", portfolio: "Yes", outline: "Yes (<=500w Skizze)", motivation: "Optional (1 A4)", rec: "—", exam: "Interview (~3 wks)" },
+      { id: "hm-muenchen", courseIndex: 0, priority: "wishlist", name: "★ HM München · Design Research (SoSe 29)", aps: "Verify (TBD)", verify: "Verify VPD (TBD)", lang: "DE (DSH-2 / TestDaF-3)", portfolio: "Yes (via NINE)", outline: "—", motivation: "—", rec: "—", exam: "Interview" },
+      { id: "hs-hannover", courseIndex: 0, priority: "backup", name: "HS Hannover · Design & Media", aps: "Yes", verify: "Verify uni-assist (TBD)", lang: "DE (TBD)", portfolio: "Yes", outline: "Yes (Thesis Synopsis)", motivation: "Yes", rec: "Optional", exam: "NC Faculty Review" },
+      { id: "tha-augsburg", courseIndex: 0, priority: "backup", name: "TH Augsburg · Identity Design", aps: "Yes", verify: "uni-assist VPD", lang: "DE (TBD)", portfolio: "Yes", outline: "—", motivation: "Yes (Bewerbung)", rec: "—", exam: "Colloquium (July)" },
+      { id: "haw-hamburg", courseIndex: 0, priority: "backup", name: "HAW Hamburg · Comm Design", aps: "Yes", verify: "uni-assist VPD", lang: "DE C1", portfolio: "Yes (+ Authorship)", outline: "In Letter of Intent", motivation: "Letter of Intent", rec: "—", exam: "Interviews (~Jun)" },
+      { id: "hsbi-bielefeld", courseIndex: 0, priority: "backup", name: "HSBI Bielefeld · Design", aps: "Yes", verify: "uni-assist VPD", lang: "DE (TBD)", portfolio: "Yes", outline: "Yes (Exposé)", motivation: "Yes", rec: "—", exam: "Feststellungsverfahren" }
+    ],
+    ieltsPlan: {
+      eyebrow: "ENGLISH SPRINT // FEB – APR 2027 (8 WEEKS · 8–10 HRS/WK)",
+      title: "IELTS Academic: Band 7.5 – 8.0 Plan",
+      callout: "Leverage your EF SET C2 Listening & Reading (8.5–9.0) — focus 60% of prep on Writing (7.0–7.5) & Speaking (7.5). Taking IELTS in Mar–Apr 2027 keeps the 2-year validity alive through Spring 2029 (covers DAAD, ★ KISD, ★ Pforzheim MCM & SoSe 2029) before German hits B1–C1!",
+      bands: [
+        { k: "Listening", v: "8.5–9.0" },
+        { k: "Reading", v: "8.5–9.0" },
+        { k: "Speaking", v: "7.5" },
+        { k: "Writing", v: "7.0–7.5" }
+      ],
+      tasks: [
+        {
+          id: "ielts-w1",
+          tag: "WEEK 1",
+          title: "Take timed Computer-Delivered Academic diagnostic + study Band 7–8 rubric",
+          detail: "Use Cambridge IELTS 17–19; benchmark exact Writing Task 1/2 & Speaking weaknesses against official public descriptors."
+        },
+        {
+          id: "ielts-w2-3",
+          tag: "WEEKS 2–3",
+          title: "Master Writing Task 1 (18m) & Task 2 (38m) structures",
+          detail: "Cover all Task 1 visuals (charts, processes, maps) and Task 2 essay archetypes. Write 3 timed essays/week with qualified Band 8 feedback."
+        },
+        {
+          id: "ielts-w4-5",
+          tag: "WEEKS 4–5",
+          title: "Speaking Part 2/3 fluency + Writing precision drill",
+          detail: "Record 15 mins/day of 2-min Part 2 design/culture cue cards & abstract Part 3 follow-ups; fix recurring Writing cohesion/grammar habits."
+        },
+        {
+          id: "ielts-w6-7",
+          tag: "WEEKS 6–7",
+          title: "Run 4 full timed computer-delivered mocks (2/week)",
+          detail: "Eliminate Reading True/False/Not Given traps and Listening Part 3/4 distractors to lock in 8.5+ on both."
+        },
+        {
+          id: "ielts-w8",
+          tag: "WEEK 8 · MAR/APR 2027",
+          title: "Sit official Computer-Delivered IELTS Academic (BC or IDP Vietnam)",
+          detail: "Results arrive in 1–5 days. Target Overall Band 7.5 – 8.0 (valid until Mar–Apr 2029)."
+        }
+      ]
+    },
+    germanPlan: {
+      eyebrow: "GERMAN ROADMAP // JAN 2027 → OCT 2028 (15–20 HRS/WK · 800–1,000 HRS)",
+      title: "A0 → TestDaF TDN 4×4 / DSH-2 Plan",
+      callout: "Digital TestDaF runs 6–8 dates/yr with ~3-week results (vs. 6 wks paper), but Goethe Hanoi/HCMC has ~30 seats/session — register the day seats open! Safety net: ★ KISD needs 0 German, ★ Weimar allows a prep path, and ★ HfG SoSe 2029 / ★ HM SoSe 2029 give you 22–24 full months.",
+      tasks: [
+        {
+          id: "de-a1-a2",
+          tag: "JAN – MAR 2027",
+          title: "Complete A1 → A2 foundation (12–15 hrs/wk alongside IELTS)",
+          detail: "Intensive Goethe-Institut / structured course + DW Nicos Weg + Anki core 1,500 words (cases, modal verbs, Perfekt/Präteritum, Nebensätze)."
+        },
+        {
+          id: "de-b1",
+          tag: "APR – JUN 2027",
+          title: "Go all-in on B1 (18–20 hrs/wk once IELTS is done)",
+          detail: "Intensive B1 course + 30 min/day Easy German / DW Top-Thema + 2×/wk 1-on-1 tutor. Pass Goethe B1 mock >= 80%."
+        },
+        {
+          id: "de-b2",
+          tag: "JUL – OCT 2027",
+          title: "Build solid B2 across all 4 skills (18–20 hrs/wk)",
+          detail: "Aspekte neu B2 / Sicher! B2 + read German design media (PAGE, Slanted, Form) + 2 structured essays/week with tutor corrections."
+        },
+        {
+          id: "de-c1-drill",
+          tag: "NOV 2027 – JAN 2028",
+          title: "C1 core + Digital TestDaF exam simulation (20 hrs/wk)",
+          detail: "Mit Erfolg zum digitalen TestDaF + official testdaf.de model exams (fast reading, graph description, timed computer speaking)."
+        },
+        {
+          id: "de-exam1",
+          tag: "JAN – MAR 2028",
+          title: "Sit Digital TestDaF Attempt #1 (~3-week results)",
+          detail: "Target TDN 4×4 (and >16 for ★ Pforzheim MACD). Covers ★ Weimar (Mar 31), ★ Pforzheim MACD (Apr 30), ★ HfG WiSe (May 15), ★ Pforzheim MCM (Jun 15)."
+        },
+        {
+          id: "de-exam2",
+          tag: "APR – MAY 2028",
+          title: "Backup Attempt #2 (if needed: Digital TestDaF or telc C1 Hochschule)",
+          detail: "Target only weakest TDN section(s) to cover ★ HfG Gmünd WiSe (May 15), ★ Pforzheim MCM (Jun 15), and Backups (HAW/HSBI Jul 15)."
+        },
+        {
+          id: "de-sose29",
+          tag: "JUN – OCT 2028",
+          title: "SoSe 2029 Lock-In (if aiming ★ HfG SoSe 2029 or ★ HM München SoSe 2029)",
+          detail: "Take final TestDaF / telc C1 in Sep–Oct 2028 (22-month runway; ★ HM accepts TestDaF-3 / DSH-2 by Jan 15, 2029)."
+        }
+      ]
+    },
+    scholarships: [
+      {
+        id: "sc-daad-q2",
+        window: "Q2 2027 (MONITOR)",
+        tier: "wishlist",
+        title: "DAAD Design Scholarship — Verify Live Autumn 2027 Vietnam Deadline",
+        amount: "€992/mo + insurance + €460/yr + travel",
+        detail: "DAAD publishes exact country dates in Q2 each year on daad.de (exact 2027 date: TBD).",
+        schools: []
+      },
+      {
+        id: "sc-daad-apply",
+        window: "OCT – NOV 2027 (TOP PRIORITY)",
+        tier: "wishlist",
+        title: "Apply: DAAD Study Scholarship (Fine Art, Design, Visual Comm & Film)",
+        amount: "€992/mo · Waives Sperrkonto + enables BW LHGebG €1,500 tuition waiver",
+        detail: "Submit DAAD Portal + upload portfolio to DAAD Media Database for Oct 2028 (WiSe 2028/29) start. Verify HM SoSe 2029 alignment (TBD).",
+        schools: [
+          { id: "th-koeln-kisd", label: "★ KISD" },
+          { id: "bauhaus-weimar", label: "★ Weimar" },
+          { id: "hs-pforzheim", label: "★ Pforzheim" },
+          { id: "hfg-schwaebisch-gmuend", label: "★ HfG Gmünd" }
+        ]
+      },
+      {
+        id: "sc-foundations",
+        window: "OCT – NOV 2027 (OPTIONAL)",
+        tier: "backup",
+        title: "Check German Foundations (Begabtenförderwerke)",
+        amount: "~€992/mo + study allowance",
+        detail: "Heinrich-Böll, Friedrich-Ebert, Konrad-Adenauer, Rosa-Luxemburg (requires strong German + civic/social engagement).",
+        schools: []
+      },
+      {
+        id: "sc-owl",
+        window: "MAR 15 – MAY 5, 2028",
+        tier: "backup",
+        title: "Deutschlandstipendium — HSBI Bielefeld (Studienfonds OWL)",
+        amount: "€300/mo (€3,600/yr)",
+        detail: "Fixed annual window on studienfonds-owl.de for upcoming WiSe 2028/29.",
+        schools: [{ id: "hsbi-bielefeld", label: "HSBI Bielefeld" }]
+      },
+      {
+        id: "sc-spring28-wish",
+        window: "SPRING / SUMMER 2028 (~MAY–JUN · TBD)",
+        tier: "wishlist",
+        title: "Deutschlandstipendium — ★ Pforzheim & ★ HfG Gmünd (WiSe 2028/29)",
+        amount: "€300/mo (min. 2 semesters)",
+        detail: "Pforzheim opens preceding Summer Semester (~mid-to-late Spring on e-campus); HfG Gmünd historically May/Jun (deutschlandstipendium@hfg-gmuend.de).",
+        schools: [
+          { id: "hs-pforzheim", label: "★ Pforzheim" },
+          { id: "hfg-schwaebisch-gmuend", label: "★ HfG Gmünd" }
+        ]
+      },
+      {
+        id: "sc-spring28-bk",
+        window: "SPRING / MID-JUN 2028 (TBD)",
+        tier: "backup",
+        title: "Deutschlandstipendium — HS Hannover (WIR) & TH Augsburg",
+        amount: "€300/mo",
+        detail: "HsH WIR-Stipendium opens every Spring (link emailed to student account); TH Augsburg opens once/yr in Summer Semester (~mid-June).",
+        schools: [
+          { id: "hs-hannover", label: "HS Hannover" },
+          { id: "tha-augsburg", label: "TH Augsburg" }
+        ]
+      },
+      {
+        id: "sc-kisd",
+        window: "MID-AUG – MID-SEP 2028 (TBD)",
+        tier: "wishlist",
+        title: "Deutschlandstipendium — ★ TH Köln (KISD)",
+        amount: "€300/mo",
+        detail: "Great timing right after WiSe 2028/29 admission on th-koeln.de (renewals ~Aug 15 – Sep 1).",
+        schools: [{ id: "th-koeln-kisd", label: "★ TH Köln (KISD)" }]
+      },
+      {
+        id: "sc-stibet",
+        window: "OCT 2028 – 2029 (ENROLLED)",
+        tier: "wishlist",
+        title: "DAAD STIBET / DAAD-Prize — ★ Weimar & ★ Pforzheim",
+        amount: "~€1,000 – €1,500 one-off grants",
+        detail: "Contact/graduation grants & annual DAAD-Prize via each university's International Office once enrolled.",
+        schools: [
+          { id: "bauhaus-weimar", label: "★ Weimar" },
+          { id: "hs-pforzheim", label: "★ Pforzheim" }
+        ]
+      },
+      {
+        id: "sc-weimar-haw",
+        window: "DEC 2028 – JAN 15, 2029",
+        tier: "wishlist",
+        title: "Deutschlandstipendium — ★ Weimar (by Jan 15, 2029) & HAW (Dec 1–31, 2028)",
+        amount: "€300/mo",
+        detail: "Weimar opens Nov/Dec 2028, closes Jan 15, 2029 (starts Apr 2029); HfG SoSe call historically Jan (TBD); HAW backup Dec 1–31, 2028.",
+        schools: [
+          { id: "bauhaus-weimar", label: "★ Weimar" },
+          { id: "hfg-schwaebisch-gmuend", label: "★ HfG (SoSe)" },
+          { id: "haw-hamburg", label: "HAW Hamburg" }
+        ]
+      },
+      {
+        id: "sc-hm",
+        window: "LATE APR – MID-MAY 2029 (TBD)",
+        tier: "wishlist",
+        title: "Deutschlandstipendium — ★ HM München (SoSe 2029 Entrants)",
+        amount: "€300/mo + HM career network",
+        detail: "Apply via hm.edu/Deutschlandstipendium during your first semester at HM (awards start WiSe 2029/30).",
+        schools: [{ id: "hm-muenchen", label: "★ HM München" }]
+      }
+    ],
+    visaAndFlights: {
+      visaWise: [
+        {
+          id: "visa-aps",
+          tag: "MAR – JUN 2027",
+          title: "Complete APS Vietnam early (4–8 wks avg; 2–3 mos peak)",
+          detail: "APS DigZert does NOT expire and is mandatory before both uni-assist (Jan 2028) and your German student visa."
+        },
+        {
+          id: "visa-wise-fin",
+          tag: "MID-JUN – EARLY JUL 2028",
+          title: "Open Sperrkonto (€11,904/yr) OR prepare DAAD Award Letter + Health Insurance",
+          detail: "Add BW €1,500/sem proof if enrolling at ★ Pforzheim or ★ HfG without DAAD. Arrange German statutory health insurance (~€140–€145/mo, incl. incoming travel coverage)."
+        },
+        {
+          id: "visa-wise-vfs",
+          tag: "EARLY – MID-JUL 2028",
+          title: "Submit visa via Auslandsportal & attend VFS Global biometrics (Hanoi / HCMC / Da Nang)",
+          detail: "Apply >=3 months before departure (processing takes 6–12 weeks via Embassy Hanoi / Consulate HCMC + local Ausländerbehörde)."
+        },
+        {
+          id: "visa-wise-stamp",
+          tag: "LATE AUG – MID-SEP 2028",
+          title: "Receive WiSe 2028/29 student visa stamp",
+          detail: "Double-check visa entry validity date matches your flight & health insurance start date."
+        }
+      ],
+      visaSose: [
+        {
+          id: "visa-sose-prep",
+          tag: "DEC 2028",
+          title: "Pre-assemble Sperrkonto (€11,904 + €700/sem HM tuition) & all visa PDFs",
+          detail: "HM München's Jan 15, 2029 deadline leaves a tight window before mid-March 2029 — have everything ready to upload the day admission arrives."
+        },
+        {
+          id: "visa-sose-vfs",
+          tag: "DEC 2028 – EARLY FEB 2029",
+          title: "Submit Auslandsportal + VFS Global immediately upon admission",
+          detail: "If visa takes 8–10 weeks, notify ★ HM / ★ HfG International Office early for late-arrival grace period if needed."
+        }
+      ],
+      flights: [
+        {
+          id: "flt-alerts",
+          tag: "JUN 2028 (WISE) · NOV/DEC 2028 (SOSE)",
+          title: "Set price alerts only (3–4 months prior) — DO NOT buy non-refundable tickets yet",
+          detail: "Track HAN/SGN → Germany (Vietnam Airlines direct to FRA/MUC, Qatar, Emirates, Singapore Airlines, Turkish). Check student fares for 30–40 kg luggage!"
+        },
+        {
+          id: "flt-visa-res",
+          tag: "AT VISA APPOINTMENT",
+          title: "Provide flight reservation only if VFS explicitly requests it",
+          detail: "Never lock a non-refundable fare before your passport comes back with the visa stamp."
+        },
+        {
+          id: "flt-book",
+          tag: "UPON VISA STAMP (4–8 WKS PRIOR)",
+          title: "Book one-way flight to land 10–14 days before orientation",
+          detail: "Target landing ~Sep 15–20, 2028 (WiSe 2028/29) or ~Mar 1–5, 2029 (SoSe 2029) to complete Anmeldung, dorm key pickup, bank unblocking & Semesterticket."
+        }
+      ],
+      airports: [
+        { id: "th-koeln-kisd", code: "FRA / DUS / CGN", uni: "★ TH Köln (KISD)", route: "Frankfurt (FRA) → ~1 hr direct ICE train to Köln Hbf, or Düsseldorf (DUS) ~40 min regional train." },
+        { id: "bauhaus-weimar", code: "FRA / BER", uni: "★ Bauhaus Weimar", route: "Frankfurt (FRA) → ~2.5–3 hrs ICE to Erfurt + 15 min regional train to Weimar." },
+        { id: "hs-pforzheim", code: "FRA / STR", uni: "★ HS Pforzheim", route: "Frankfurt (FRA) → ~1.5–2 hrs ICE via Karlsruhe, or Stuttgart (STR) ~1 hr train." },
+        { id: "hfg-schwaebisch-gmuend", code: "STR / FRA", uni: "★ HfG Gmünd", route: "Stuttgart (STR) → ~1 hr regional train, or Frankfurt (FRA) ~2.5 hrs via Stuttgart." },
+        { id: "hm-muenchen", code: "MUC (DIRECT)", uni: "★ HM München", route: "Munich (MUC) — Vietnam Airlines direct HAN/SGN ↔ MUC, then ~40 min S-Bahn S1/S8." }
+      ]
+    }
   };
 
   const COLORS = {
@@ -421,6 +692,7 @@
     isEditing: false,
     hasLocalEdits: false,
     playbookChecks: {},
+    activePlaybookTab: "roadmap",
     geoData: null, // { states: FeatureCollection, internalBorders: GeoJSON|null, outerBorder: GeoJSON|null }
     projection: null,
     pathGenerator: null
@@ -1952,128 +2224,394 @@
   function renderPlaybookView() {
     if (!dom.playbookRoot) return;
 
-    const allTasks = PLAYBOOK_DATA.phases.flatMap((p) => p.tasks);
+    // Collect every checkable task across all Playbook modules
+    const phaseTasks = PLAYBOOK_DATA.phases.flatMap((p) => p.tasks);
+    const langTasks = [...PLAYBOOK_DATA.ieltsPlan.tasks, ...PLAYBOOK_DATA.germanPlan.tasks];
+    const scholarshipTasks = PLAYBOOK_DATA.scholarships;
+    const visaFlightTasks = [
+      ...PLAYBOOK_DATA.visaAndFlights.visaWise,
+      ...PLAYBOOK_DATA.visaAndFlights.visaSose,
+      ...PLAYBOOK_DATA.visaAndFlights.flights
+    ];
+
+    const countDone = (arr) => arr.filter((t) => Boolean(state.playbookChecks[t.id])).length;
+    const allTasks = [...phaseTasks, ...langTasks, ...scholarshipTasks, ...visaFlightTasks];
     const totalCount = allTasks.length;
-    const doneCount = allTasks.filter((t) => Boolean(state.playbookChecks[t.id])).length;
+    const doneCount = countDone(allTasks);
     const pct = totalCount ? Math.round((doneCount / totalCount) * 100) : 0;
 
-    // Remember which phase accordions are currently open before re-rendering
+    // Remember open phases when on roadmap tab
     const openPhases = new Set();
     dom.playbookRoot.querySelectorAll(".phase-card[open]").forEach((el) => {
       openPhases.add(el.getAttribute("data-phase-id"));
     });
-    const hasExistingDom = dom.playbookRoot.children.length > 0;
+    const hadPhasesDom = dom.playbookRoot.querySelector(".phase-card") !== null;
 
-    const tracksHtml = PLAYBOOK_DATA.tracks
-      .map(
-        (tr) => `
-        <article class="track-card ${tr.cls}">
-          <div class="track-head">
-            <span class="track-label">${escapeHtml(tr.label)}</span>
-            <span class="track-fee">${escapeHtml(tr.fee)}</span>
-          </div>
-          <p class="track-desc">${highlightTbdInline(tr.desc)}</p>
-          <div class="school-jump-row">
-            ${tr.schools
-              .map(
-                (s) =>
-                  `<button type="button" class="school-jump-pill" data-open-school="${escapeHtml(s.id)}" data-course-index="${s.courseIndex || 0}">${highlightTbdInline(s.label)} ↗</button>`
-              )
-              .join("")}
-          </div>
-        </article>
-      `
-      )
-      .join("");
+    const wishlistSchools = state.schools.filter((s) => s.priority === "wishlist");
+    const backupSchools = state.schools.filter((s) => s.priority !== "wishlist");
 
-    const phasesHtml = PLAYBOOK_DATA.phases
-      .map((phase) => {
-        const phaseDone = phase.tasks.filter((t) => Boolean(state.playbookChecks[t.id])).length;
-        const isComplete = phaseDone === phase.tasks.length;
-        const isOpen = hasExistingDom ? openPhases.has(phase.id) : phase.defaultOpen;
+    const renderTaskRow = (task, tagClass = "") => {
+      const checked = Boolean(state.playbookChecks[task.id]);
+      return `
+        <label class="task-row${checked ? " is-checked" : ""}">
+          <input type="checkbox" class="task-checkbox" data-task-id="${escapeHtml(task.id)}" ${checked ? "checked" : ""} />
+          <span class="task-content">
+            <span class="task-title">
+              ${task.tag ? `<span class="task-meta-tag${tagClass ? " " + tagClass : ""}">${escapeHtml(task.tag)}</span>` : ""}
+              ${highlightTbdInline(task.title)}
+            </span>
+            <span class="task-detail">${highlightTbdInline(task.detail)}</span>
+          </span>
+        </label>
+      `;
+    };
 
-        return `
-          <details class="phase-card" data-phase-id="${escapeHtml(phase.id)}"${isOpen ? " open" : ""}>
-            <summary class="phase-summary">
-              <div class="phase-title-group">
-                <span class="phase-eyebrow">${escapeHtml(phase.eyebrow)}</span>
-                <span class="phase-name">${escapeHtml(phase.title)}</span>
-              </div>
-              <div class="phase-right">
-                <span class="phase-count-pill${isComplete ? " is-complete" : ""}">${phaseDone} / ${phase.tasks.length}</span>
-                <span class="dossier-chevron" aria-hidden="true">+</span>
-              </div>
-            </summary>
-            <div class="phase-tasks">
-              ${phase.tasks
-                .map((task) => {
-                  const checked = Boolean(state.playbookChecks[task.id]);
-                  return `
-                    <label class="task-row${checked ? " is-checked" : ""}">
-                      <input type="checkbox" class="task-checkbox" data-task-id="${escapeHtml(task.id)}" ${checked ? "checked" : ""} />
-                      <span class="task-content">
-                        <span class="task-title">${highlightTbdInline(task.title)}</span>
-                        <span class="task-detail">${highlightTbdInline(task.detail)}</span>
-                      </span>
-                    </label>
-                  `;
+    const subtabs = [
+      { id: "roadmap", label: "01 // ROADMAP", badge: `${countDone(phaseTasks)}/${phaseTasks.length}` },
+      { id: "languages", label: "02 // DE & IELTS PLANS", badge: `${countDone(langTasks)}/${langTasks.length}` },
+      { id: "scholarships", label: "03 // SCHOLARSHIPS", badge: `${countDone(scholarshipTasks)}/${scholarshipTasks.length}` },
+      { id: "visa-flights", label: "04 // VISA & FLIGHTS", badge: `${countDone(visaFlightTasks)}/${visaFlightTasks.length}` },
+      { id: "matrix", label: "05 // DOC MATRIX", badge: `${PLAYBOOK_DATA.matrix.length}` }
+    ];
+
+    let activePanelHtml = "";
+
+    if (state.activePlaybookTab === "roadmap") {
+      const tracksHtml = PLAYBOOK_DATA.tracks
+        .map(
+          (tr) => `
+          <article class="track-card ${tr.cls}">
+            <div class="track-head">
+              <span class="track-label">${escapeHtml(tr.label)}</span>
+              <span class="track-fee">${escapeHtml(tr.fee)}</span>
+            </div>
+            <p class="track-desc">${highlightTbdInline(tr.desc)}</p>
+            <div class="school-jump-row">
+              ${tr.schools
+                .map((s) => {
+                  const isWish = wishlistSchools.some((w) => w.id === s.id);
+                  return `<button type="button" class="school-jump-pill${isWish ? " is-wish" : ""}" data-open-school="${escapeHtml(s.id)}" data-course-index="${s.courseIndex || 0}">${isWish ? "★ " : ""}${highlightTbdInline(s.label)} ↗</button>`;
                 })
                 .join("")}
             </div>
-          </details>
-        `;
-      })
-      .join("");
+          </article>
+        `
+        )
+        .join("");
 
-    const calendarHtml = PLAYBOOK_DATA.calendar
-      .map((item) => {
-        const levelClass = item.level === "urgent" ? " is-urgent" : item.level === "early" ? " is-early" : "";
-        return `
-          <div class="cal-item${levelClass}">
-            <span class="cal-date">${escapeHtml(item.date)}</span>
-            <p class="cal-action">${highlightTbdInline(item.action)}</p>
-            ${
-              item.schools.length
-                ? `<div class="school-jump-row">
-                    ${item.schools
-                      .map(
-                        (s) =>
-                          `<button type="button" class="school-jump-pill" data-open-school="${escapeHtml(s.id)}" data-course-index="${s.courseIndex || 0}">${escapeHtml(s.label)} ↗</button>`
-                      )
-                      .join("")}
-                  </div>`
-                : ""
-            }
+      const phasesHtml = PLAYBOOK_DATA.phases
+        .map((phase) => {
+          const phaseDone = countDone(phase.tasks);
+          const isComplete = phaseDone === phase.tasks.length;
+          const isOpen = hadPhasesDom ? openPhases.has(phase.id) : phase.defaultOpen;
+
+          return `
+            <details class="phase-card" data-phase-id="${escapeHtml(phase.id)}"${isOpen ? " open" : ""}>
+              <summary class="phase-summary">
+                <div class="phase-title-group">
+                  <span class="phase-eyebrow">${escapeHtml(phase.eyebrow)}</span>
+                  <span class="phase-name">${escapeHtml(phase.title)}</span>
+                </div>
+                <div class="phase-right">
+                  <span class="phase-count-pill${isComplete ? " is-complete" : ""}">${phaseDone} / ${phase.tasks.length}</span>
+                  <span class="dossier-chevron" aria-hidden="true">+</span>
+                </div>
+              </summary>
+              <div class="phase-tasks">
+                ${phase.tasks.map((task) => renderTaskRow(task)).join("")}
+              </div>
+            </details>
+          `;
+        })
+        .join("");
+
+      const calendarHtml = PLAYBOOK_DATA.calendar
+        .map((item) => {
+          const levelClass = item.level === "urgent" ? " is-urgent" : item.level === "early" ? " is-early" : "";
+          return `
+            <div class="cal-item${levelClass}">
+              <span class="cal-date">${escapeHtml(item.date)}</span>
+              <p class="cal-action">${highlightTbdInline(item.action)}</p>
+              ${
+                item.schools.length
+                  ? `<div class="school-jump-row">
+                      ${item.schools
+                        .map((s) => {
+                          const isWish = wishlistSchools.some((w) => w.id === s.id);
+                          return `<button type="button" class="school-jump-pill${isWish ? " is-wish" : ""}" data-open-school="${escapeHtml(s.id)}" data-course-index="${s.courseIndex || 0}">${isWish ? "★ " : ""}${escapeHtml(s.label)} ↗</button>`;
+                        })
+                        .join("")}
+                    </div>`
+                  : ""
+              }
+            </div>
+          `;
+        })
+        .join("");
+
+      activePanelHtml = `
+        <section class="priority-strip" aria-label="Wishlist priority tiers">
+          <div class="priority-box is-wishlist">
+            <div class="priority-box-head">
+              <span>★ TOP 5 WISHLIST (PRIORITY TIER 1 · 6 PROGRAMS)</span>
+              <span>WISE 2028/29 + SOSE 2029</span>
+            </div>
+            <div class="school-jump-row">
+              ${wishlistSchools
+                .map(
+                  (s) =>
+                    `<button type="button" class="school-jump-pill is-wish" data-open-school="${escapeHtml(s.id)}" data-course-index="0">★ ${escapeHtml(s.shortName)} ↗</button>`
+                )
+                .join("")}
+            </div>
           </div>
-        `;
-      })
-      .join("");
+          <div class="priority-box">
+            <div class="priority-box-head">
+              <span>BACKUP SCHOOLS (TIER 2 · 4 PROGRAMS)</span>
+              <span>ALL TUITION-FREE</span>
+            </div>
+            <div class="school-jump-row">
+              ${backupSchools
+                .map(
+                  (s) =>
+                    `<button type="button" class="school-jump-pill" data-open-school="${escapeHtml(s.id)}" data-course-index="0">${escapeHtml(s.shortName)} ↗</button>`
+                )
+                .join("")}
+            </div>
+          </div>
+        </section>
 
-    const matrixRowsHtml = PLAYBOOK_DATA.matrix
-      .map(
-        (row) => `
-        <tr data-open-school="${escapeHtml(row.id)}" data-course-index="${row.courseIndex}">
-          <td class="matrix-program-cell">${escapeHtml(row.name)}</td>
-          <td>${formatMatrixCell(row.aps)}</td>
-          <td>${formatMatrixCell(row.verify)}</td>
-          <td>${formatMatrixCell(row.lang)}</td>
-          <td>${formatMatrixCell(row.portfolio)}</td>
-          <td>${formatMatrixCell(row.outline)}</td>
-          <td>${formatMatrixCell(row.motivation)}</td>
-          <td>${formatMatrixCell(row.rec)}</td>
-          <td>${formatMatrixCell(row.exam)}</td>
-        </tr>
-      `
-      )
-      .join("");
+        <section aria-label="Credential verification tracks">
+          <div class="playbook-block-kicker" style="margin-bottom: 12px;">
+            <span>CREDENTIAL VERIFICATION ROUTER // 3 TRACKS</span>
+            <span>DO NOT MIX PORTALS</span>
+          </div>
+          <div class="tracks-grid">${tracksHtml}</div>
+        </section>
+
+        <section class="playbook-main-grid">
+          <div class="phases-column">
+            <div class="playbook-block-kicker">
+              <span>STEP-BY-STEP CHECKLIST // 7 PHASES</span>
+              <span>AUTO-SAVED LOCALLY</span>
+            </div>
+            ${phasesHtml}
+          </div>
+
+          <div class="calendar-column">
+            <div class="playbook-block-kicker">
+              <span>CHRONOLOGICAL CALENDAR // 2027 → 2029</span>
+              <span>CLICK SCHOOL FOR DOSSIER</span>
+            </div>
+            <div class="calendar-card">
+              <div class="cal-timeline">${calendarHtml}</div>
+            </div>
+          </div>
+        </section>
+      `;
+    } else if (state.activePlaybookTab === "languages") {
+      const ielts = PLAYBOOK_DATA.ieltsPlan;
+      const german = PLAYBOOK_DATA.germanPlan;
+      activePanelHtml = `
+        <section class="two-col-modules" aria-label="German and IELTS study plans">
+          <article class="module-panel">
+            <div class="module-header">
+              <div>
+                <div class="module-eyebrow">${escapeHtml(ielts.eyebrow)}</div>
+                <h3 class="module-title">${escapeHtml(ielts.title)}</h3>
+              </div>
+              <span class="phase-count-pill${countDone(ielts.tasks) === ielts.tasks.length ? " is-complete" : ""}">${countDone(ielts.tasks)} / ${ielts.tasks.length}</span>
+            </div>
+            <p class="module-callout">${escapeHtml(ielts.callout)}</p>
+            <div class="band-math-grid">
+              ${ielts.bands
+                .map(
+                  (b) => `
+                <div class="band-cell">
+                  <div class="band-cell-k">${escapeHtml(b.k)}</div>
+                  <div class="band-cell-v">${escapeHtml(b.v)}</div>
+                </div>
+              `
+                )
+                .join("")}
+            </div>
+            <div style="display:flex;flex-direction:column;gap:8px;">
+              ${ielts.tasks.map((t) => renderTaskRow(t)).join("")}
+            </div>
+          </article>
+
+          <article class="module-panel">
+            <div class="module-header">
+              <div>
+                <div class="module-eyebrow is-de">${escapeHtml(german.eyebrow)}</div>
+                <h3 class="module-title">${escapeHtml(german.title)}</h3>
+              </div>
+              <span class="phase-count-pill${countDone(german.tasks) === german.tasks.length ? " is-complete" : ""}">${countDone(german.tasks)} / ${german.tasks.length}</span>
+            </div>
+            <p class="module-callout is-de">${escapeHtml(german.callout)}</p>
+            <div style="display:flex;flex-direction:column;gap:8px;">
+              ${german.tasks.map((t) => renderTaskRow(t, "is-de")).join("")}
+            </div>
+          </article>
+        </section>
+      `;
+    } else if (state.activePlaybookTab === "scholarships") {
+      const schHtml = PLAYBOOK_DATA.scholarships
+        .map((item) => {
+          const checked = Boolean(state.playbookChecks[item.id]);
+          const isWish = item.tier === "wishlist";
+          return `
+            <div class="task-row${checked ? " is-checked" : ""}" style="flex-direction:column;gap:8px;cursor:default;">
+              <label style="display:flex;align-items:flex-start;gap:11px;width:100%;cursor:pointer;">
+                <input type="checkbox" class="task-checkbox" data-task-id="${escapeHtml(item.id)}" ${checked ? "checked" : ""} />
+                <span class="task-content">
+                  <span class="task-title">
+                    <span class="task-meta-tag${isWish ? " is-wish" : ""}">${escapeHtml(item.window)}</span>
+                    ${highlightTbdInline(item.title)}
+                  </span>
+                  <span class="scholarship-amount" style="margin-top:2px;">${highlightTbdInline(item.amount)}</span>
+                  <span class="task-detail">${highlightTbdInline(item.detail)}</span>
+                </span>
+              </label>
+              ${
+                item.schools && item.schools.length
+                  ? `<div class="school-jump-row" style="padding-left:28px;">
+                      ${item.schools
+                        .map(
+                          (s) =>
+                            `<button type="button" class="school-jump-pill${s.label.includes("★") ? " is-wish" : ""}" data-open-school="${escapeHtml(s.id)}" data-course-index="0">${escapeHtml(s.label)} ↗</button>`
+                        )
+                        .join("")}
+                    </div>`
+                  : ""
+              }
+            </div>
+          `;
+        })
+        .join("");
+
+      activePanelHtml = `
+        <section class="module-panel" aria-label="All scholarships timeline">
+          <div class="module-header">
+            <div>
+              <div class="module-eyebrow is-wish">FUNDING TRACKER // DAAD + ALL 9 DEUTSCHLANDSTIPENDIUM WINDOWS</div>
+              <h3 class="module-title">All Scholarships Timeline (2027 → 2029)</h3>
+            </div>
+            <span class="phase-count-pill${countDone(scholarshipTasks) === scholarshipTasks.length ? " is-complete" : ""}">${countDone(scholarshipTasks)} / ${scholarshipTasks.length}</span>
+          </div>
+          <p class="module-callout is-warn">
+            <strong>Priority Strategy:</strong> DAAD (Autumn 2027, €992/mo) is the only full-ride scholarship — it waives the €11,904 blocked account AND enables Baden-Württemberg LHGebG €1,500 tuition exemption at ★ Pforzheim &amp; ★ HfG Gmünd. Deutschlandstipendium (€300/mo) is a partial merit supplement available at all 9 schools.
+          </p>
+          <div style="display:flex;flex-direction:column;gap:10px;">${schHtml}</div>
+        </section>
+      `;
+    } else if (state.activePlaybookTab === "visa-flights") {
+      const vf = PLAYBOOK_DATA.visaAndFlights;
+      activePanelHtml = `
+        <section class="two-col-modules" aria-label="Visa and flight timelines">
+          <article class="module-panel">
+            <div class="module-header">
+              <div>
+                <div class="module-eyebrow">VIETNAM → GERMANY // APS (4–8 WKS) + VFS GLOBAL (6–12 WKS)</div>
+                <h3 class="module-title">Visa Application Timeline</h3>
+              </div>
+              <span class="phase-count-pill">${countDone([...vf.visaWise, ...vf.visaSose])} / ${vf.visaWise.length + vf.visaSose.length}</span>
+            </div>
+            <div class="dossier-sublabel">TRACK A // WISE 2028/29 (OCT 2028 ARRIVAL — ★ KISD, ★ WEIMAR, ★ PFORZHEIM, ★ HFG)</div>
+            <div style="display:flex;flex-direction:column;gap:8px;">
+              ${vf.visaWise.map((t) => renderTaskRow(t, "is-wish")).join("")}
+            </div>
+            <div class="dossier-sublabel" style="margin-top:6px;">TRACK B // SOSE 2029 (MAR 2029 ARRIVAL — ★ HM MÜNCHEN, ★ HFG SOSE)</div>
+            <div style="display:flex;flex-direction:column;gap:8px;">
+              ${vf.visaSose.map((t) => renderTaskRow(t, "is-de")).join("")}
+            </div>
+          </article>
+
+          <article class="module-panel">
+            <div class="module-header">
+              <div>
+                <div class="module-eyebrow is-wish">RELOCATION // VIETNAM → GERMANY AIRPORTS</div>
+                <h3 class="module-title">Flight Tickets &amp; Arrival Timeline</h3>
+              </div>
+              <span class="phase-count-pill">${countDone(vf.flights)} / ${vf.flights.length}</span>
+            </div>
+            <p class="module-callout is-warn">
+              <strong>Golden Rule:</strong> Never buy a non-refundable flight before your German student visa is stamped! Aim to land 10–14 days before orientation for Anmeldung, dorm keys &amp; bank activation.
+            </p>
+            <div style="display:flex;flex-direction:column;gap:8px;">
+              ${vf.flights.map((t) => renderTaskRow(t)).join("")}
+            </div>
+            <div class="dossier-sublabel" style="margin-top:6px;">BEST DESTINATION AIRPORTS FOR YOUR ★ TOP 5 WISHLIST</div>
+            <div class="airport-grid">
+              ${vf.airports
+                .map(
+                  (a) => `
+                <div class="airport-card" data-open-school="${escapeHtml(a.id)}" data-course-index="0">
+                  <span class="airport-code">${escapeHtml(a.code)}</span>
+                  <span class="airport-uni">${escapeHtml(a.uni)}</span>
+                  <span class="airport-route">${escapeHtml(a.route)}</span>
+                </div>
+              `
+                )
+                .join("")}
+            </div>
+          </article>
+        </section>
+      `;
+    } else if (state.activePlaybookTab === "matrix") {
+      const matrixRowsHtml = PLAYBOOK_DATA.matrix
+        .map(
+          (row) => `
+          <tr class="${row.priority === "wishlist" ? "is-wish-row" : ""}" data-open-school="${escapeHtml(row.id)}" data-course-index="${row.courseIndex}">
+            <td class="matrix-program-cell">${escapeHtml(row.name)}</td>
+            <td>${formatMatrixCell(row.aps)}</td>
+            <td>${formatMatrixCell(row.verify)}</td>
+            <td>${formatMatrixCell(row.lang)}</td>
+            <td>${formatMatrixCell(row.portfolio)}</td>
+            <td>${formatMatrixCell(row.outline)}</td>
+            <td>${formatMatrixCell(row.motivation)}</td>
+            <td>${formatMatrixCell(row.rec)}</td>
+            <td>${formatMatrixCell(row.exam)}</td>
+          </tr>
+        `
+        )
+        .join("");
+
+      activePanelHtml = `
+        <section class="matrix-card" aria-label="Quick-reference document matrix">
+          <div class="playbook-block-kicker">
+            <span>QUICK-REFERENCE DOCUMENT MATRIX // ★ TOP 5 WISHLIST FIRST, THEN 4 BACKUPS</span>
+            <span>CLICK ANY ROW TO INSPECT</span>
+          </div>
+          <div class="matrix-scroll">
+            <table class="matrix-table">
+              <thead>
+                <tr>
+                  <th>Program</th>
+                  <th>APS (VN)</th>
+                  <th>Verification</th>
+                  <th>Language</th>
+                  <th>Portfolio</th>
+                  <th>Outline / Exposé</th>
+                  <th>Motivation</th>
+                  <th>Rec Letter</th>
+                  <th>Test / Interview</th>
+                </tr>
+              </thead>
+              <tbody>${matrixRowsHtml}</tbody>
+            </table>
+          </div>
+        </section>
+      `;
+    }
 
     dom.playbookRoot.innerHTML = `
       <header class="playbook-hero">
         <div>
           <div class="playbook-eyebrow">TARGET INTAKE // WISE 2028/29 (OCT 2028) – SOSE 2029 (MAR 2029)</div>
-          <h2 class="playbook-title">APPLICATION PLAYBOOK &amp; 2027–2029 TIMELINE</h2>
+          <h2 class="playbook-title">MASTER PLAYBOOK &amp; 2027–2029 ROADMAP</h2>
           <p class="playbook-subtitle">
-            Tailored from Jan 2027 toward Winter Semester 2028/29 &amp; Summer Semester 2029 — including DAAD Autumn 2027 &amp; all 9 universities' Deutschlandstipendium windows. Progress saves automatically in your browser.
+            Prioritized around your ★ Top 5 Wishlist (KISD, Weimar, Pforzheim, HfG Gmünd, HM) — combining Application Phases, German A0→TestDaF 4 &amp; IELTS 7.5–8.0 Study Plans, All Scholarships, Visa &amp; Flights. Every checkbox auto-saves locally.
           </p>
         </div>
         <div class="playbook-progress-box">
@@ -2086,65 +2624,41 @@
           </div>
           ${
             doneCount > 0
-              ? `<button type="button" class="playbook-reset-btn" id="reset-playbook-btn">Reset checklist</button>`
+              ? `<button type="button" class="playbook-reset-btn" id="reset-playbook-btn">Reset all checkboxes</button>`
               : ""
           }
         </div>
       </header>
 
-      <section aria-label="Credential verification tracks">
-        <div class="playbook-block-kicker" style="margin-bottom: 12px;">
-          <span>CREDENTIAL VERIFICATION ROUTER // 3 TRACKS</span>
-          <span>DO NOT MIX PORTALS</span>
-        </div>
-        <div class="tracks-grid">${tracksHtml}</div>
-      </section>
+      <nav class="playbook-subtabs" role="tablist" aria-label="Playbook sections">
+        ${subtabs
+          .map(
+            (tab) => `
+          <button
+            type="button"
+            class="playbook-subtab${state.activePlaybookTab === tab.id ? " is-active" : ""}"
+            role="tab"
+            aria-selected="${state.activePlaybookTab === tab.id}"
+            data-playbook-tab="${tab.id}"
+          >
+            <span>${tab.label}</span>
+            <span class="subtab-badge">${tab.badge}</span>
+          </button>
+        `
+          )
+          .join("")}
+      </nav>
 
-      <section class="playbook-main-grid">
-        <div class="phases-column">
-          <div class="playbook-block-kicker">
-            <span>STEP-BY-STEP CHECKLIST // 7 PHASES</span>
-            <span>AUTO-SAVED LOCALLY</span>
-          </div>
-          ${phasesHtml}
-        </div>
-
-        <div class="calendar-column">
-          <div class="playbook-block-kicker">
-            <span>CHRONOLOGICAL CALENDAR // 2027 → 2029</span>
-            <span>CLICK SCHOOL FOR DOSSIER</span>
-          </div>
-          <div class="calendar-card">
-            <div class="cal-timeline">${calendarHtml}</div>
-          </div>
-        </div>
-      </section>
-
-      <section class="matrix-card" aria-label="Quick-reference document matrix">
-        <div class="playbook-block-kicker">
-          <span>QUICK-REFERENCE DOCUMENT MATRIX // 10 PROGRAMS</span>
-          <span>CLICK ANY ROW TO INSPECT</span>
-        </div>
-        <div class="matrix-scroll">
-          <table class="matrix-table">
-            <thead>
-              <tr>
-                <th>Program</th>
-                <th>APS (VN)</th>
-                <th>Verification</th>
-                <th>Language</th>
-                <th>Portfolio</th>
-                <th>Outline / Exposé</th>
-                <th>Motivation</th>
-                <th>Rec Letter</th>
-                <th>Test / Interview</th>
-              </tr>
-            </thead>
-            <tbody>${matrixRowsHtml}</tbody>
-          </table>
-        </div>
-      </section>
+      ${activePanelHtml}
     `;
+
+    // Bind Playbook sub-tabs
+    dom.playbookRoot.querySelectorAll("[data-playbook-tab]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        state.activePlaybookTab = btn.getAttribute("data-playbook-tab");
+        renderPlaybookView();
+      });
+    });
 
     // Bind checkbox persistence
     dom.playbookRoot.querySelectorAll(".task-checkbox").forEach((input) => {
@@ -2167,7 +2681,7 @@
       });
     }
 
-    // Bind clickable school pills & matrix rows -> open 1/3 editorial drawer directly!
+    // Bind clickable school pills, airport cards & matrix rows -> open 1/3 editorial drawer directly!
     dom.playbookRoot.querySelectorAll("[data-open-school]").forEach((el) => {
       el.addEventListener("click", (e) => {
         e.stopPropagation();
