@@ -49,291 +49,6 @@
         ]
       }
     ],
-    phases: [
-      {
-        id: "phase-0",
-        eyebrow: "PHASE 0 // JAN – MAR 2027",
-        title: "Eligibility Audit & TBD Verification",
-        defaultOpen: true,
-        tasks: [
-          {
-            id: "p0-ects",
-            title: "Verify Bachelor's ECTS equivalence (180 vs. 210 vs. 240 CP)",
-            detail: "180 ECTS direct: Weimar, Pforzheim MACD, KISD. 210 ECTS ideal (180 bridgeable): HfG Gmünd, TH Augsburg, HM (>=18-wk practical catch-up). 240 CP: HS Hannover (180/210 bridgeable with >=4 mo work experience)."
-          },
-          {
-            id: "p0-gpa",
-            title: "Convert GPA using Modified Bavarian Formula",
-            detail: "Check thresholds: Pforzheim MCM (<=2.5 Design / <=2.0 Business), HM München (<=2.5), Pforzheim MACD (above-average GPA)."
-          },
-          {
-            id: "p0-tbd-emails",
-            title: "Email admissions offices to clear remaining TBD items",
-            detail: "Confirm: exact German cert for Hannover/HSBI/THA; uni-assist VPD route for Hannover & HM Design; APS at Studienkolleg Konstanz for Vietnam; portfolio requirement for Pforzheim MCM."
-          },
-          {
-            id: "p0-intake",
-            title: "Lock in WiSe 2028/29 (Oct 2028) + SoSe 2029 (Mar 2029) strategy",
-            detail: "WiSe 2028/29 covers 9 of 10 programs (apply Jan – Jul 2028). SoSe 2029 covers HM München (Nov 15, 2028 – Jan 15, 2029) plus backup intakes at HfG Gmünd & HSBI."
-          }
-        ]
-      },
-      {
-        id: "phase-1",
-        eyebrow: "PHASE 1 // MAR – SEP 2027",
-        title: "Core Gatekeepers (APS + Language Exams)",
-        defaultOpen: true,
-        tasks: [
-          {
-            id: "p1-aps",
-            title: "Apply for APS Certificate (Vietnam) early in 2027",
-            detail: "Critical bottleneck: uni-assist will not process Vietnamese degrees without APS, and APS is required for Pforzheim & student visa."
-          },
-          {
-            id: "p1-german",
-            title: "Pass German C1 exam (TestDaF TDN 4 / DSH-2 / telc C1 Hochschule)",
-            detail: "Aim for TestDaF >16 (all 4s) or DSH-2 by Sep 2027 — covers Weimar, HAW, Pforzheim MACD & MCM, HfG Gmünd, and HM simultaneously."
-          },
-          {
-            id: "p1-english",
-            title: "Complete English test (TOEFL iBT >= 72 or IELTS)",
-            detail: "Mandatory for 100% English-taught TH Köln (KISD); English B2 also required alongside German C1 for Pforzheim MCM."
-          },
-          {
-            id: "p1-translations",
-            title: "Prepare certified EN/DE translations & copies",
-            detail: "High school diploma, Bachelor's degree certificate, and full Transcript of Records showing credits and grades."
-          }
-        ]
-      },
-      {
-        id: "phase-2",
-        eyebrow: "PHASE 2 // Q2 & OCT – NOV 2027",
-        title: "Full Scholarship Wave (DAAD for Oct 2028 Start)",
-        defaultOpen: false,
-        tasks: [
-          {
-            id: "p2-daad-portal",
-            title: "Check DAAD Q2 2027 call & apply Autumn 2027 (~Oct – Nov 2027)",
-            detail: "DAAD Study Scholarship (Fine Art, Design, Visual Comm & Film): €992/mo + insurance + €460/yr study allowance + travel for Oct 2028 start (exact 2027 deadline published Q2 2027 on daad.de: TBD). Waives blocked account & enables BW LHGebG tuition exemption."
-          },
-          {
-            id: "p2-daad-media",
-            title: "Upload curated portfolio to DAAD Media Database (Autumn 2027)",
-            detail: "After registering in the DAAD portal, upload work samples via the Media Database link per discipline guidelines."
-          },
-          {
-            id: "p2-foundations",
-            title: "Optional: Check German Begabtenförderwerke deadlines (Autumn 2027)",
-            detail: "Heinrich-Böll, Friedrich-Ebert, Konrad-Adenauer, Rosa-Luxemburg (~€992/mo + study allowance; strong German & civic engagement required)."
-          }
-        ]
-      },
-      {
-        id: "phase-3",
-        eyebrow: "PHASE 3 // NOV 2027 – JAN 2028",
-        title: "Master Asset Kit & Tailored Materials",
-        defaultOpen: false,
-        tasks: [
-          {
-            id: "p3-core-docs",
-            title: "Assemble reusable core PDFs (CV DE + EN, transcripts, work proofs)",
-            detail: "Include employment/internship letters if bridging <240 CP for HS Hannover or <210 ECTS for HM München."
-          },
-          {
-            id: "p3-rec-letters",
-            title: "Secure 1–2 academic / professional recommendation letters",
-            detail: "Mandatory for TH Köln (KISD) and HS Pforzheim MACD; helpful supporting document for HS Hannover."
-          },
-          {
-            id: "p3-portfolio",
-            title: "Build modular Master Design Portfolio",
-            detail: "Clearly state design problem, audience, process, theory & your exact individual contribution per project (covers Weimar, HAW authorship & KISD)."
-          },
-          {
-            id: "p3-outlines",
-            title: "Draft school-specific Project Outlines / Exposés / Intent Letters",
-            detail: "Weimar topic outline · Hannover thesis synopsis · HSBI Exposé · HfG Gmünd Projektskizze (2–3 pp, max 500 words) · HAW signed Statement of Authorship · KISD English Letter of Intent."
-          },
-          {
-            id: "p3-consult",
-            title: "Optional: Book free HS Hannover Zoom portfolio consultation (Nov–Dec 2027)",
-            detail: "Get direct German faculty feedback ahead of the Jan–Jul 2028 submission sprint."
-          }
-        ]
-      },
-      {
-        id: "phase-4",
-        eyebrow: "PHASE 4 // JAN – FEB 2028 (6–8 WKS LEAD TIME)",
-        title: "Credential Verification Routing (WiSe 2028/29)",
-        defaultOpen: false,
-        tasks: [
-          {
-            id: "p4-vpd-batch",
-            title: "Submit Track A uni-assist VPDs early (Jan – early Feb 2028)",
-            detail: "Prioritize TH Augsburg (due Apr 15, 2028), TH Köln KISD (Mar 31, 2028), Weimar (Mar 31, 2028), HAW Hamburg, and HSBI Bielefeld. Allow 4–8 weeks."
-          },
-          {
-            id: "p4-konstanz",
-            title: "Send HfG Schwäbisch Gmünd docs to Studienkolleg Konstanz (Feb – Mar 2028)",
-            detail: "Free BW state credential recognition — send 2–3 months before May 15, 2028 (or Aug–Sep 2028 for SoSe 2029)."
-          }
-        ]
-      },
-      {
-        id: "phase-5",
-        eyebrow: "PHASE 5 // JAN 2028 – JAN 2029",
-        title: "WiSe 2028/29 + SoSe 2029 Submissions & Deutschlandstipendium",
-        defaultOpen: false,
-        tasks: [
-          {
-            id: "p5-mar",
-            title: "March 2028: HS Hannover (Mar 15), Weimar (Mar 31), KISD uni-assist (Mar 31)",
-            detail: "Watch Hannover's international March 15, 2028 deadline (5 weeks earlier than domestic April 19). Also opens HSBI Studienfonds OWL Deutschlandstipendium (Mar 15 – May 5, 2028)."
-          },
-          {
-            id: "p5-apr",
-            title: "April 2028: TH Augsburg (Apr 15), Pforzheim MACD (Apr 30), KISD CaMS (~Apr 30)",
-            detail: "MACD uses 2 separate portals on desktop with strict Ausschlussfrist cut-off; upload KISD portfolio only to CaMS."
-          },
-          {
-            id: "p5-may",
-            title: "May 2028: HAW Portfolio (~early May, TBD) & HfG Gmünd WiSe (May 15, 2028)",
-            detail: "Also check Deutschlandstipendium windows for HsH (Spring 2028), Pforzheim (Spring/Summer 2028), HfG Gmünd (~May/Jun 2028) & THA (~May/Jun 2028)."
-          },
-          {
-            id: "p5-jun-jul",
-            title: "Jun–Jul 2028: HAW Interviews, Pforzheim MCM & HSBI Reg (Jun 15), myHAW/HSBI (Jul 15), THA Exam (Jul)",
-            detail: "Complete Step 2 formal enrollments with VPD + passed aptitude proofs; apply TH Köln Deutschlandstipendium (~Mid-Aug – Mid-Sep 2028)."
-          },
-          {
-            id: "p5-hm",
-            title: "SoSe 2029 Wave (Nov 2028 – Jan 2029): HM München (Nov 15 – Jan 15), HfG (Nov 15/18), HSBI (Dec 15 / Jan 15)",
-            detail: "For HM München: submit HM Portal + NINE portfolio by Jan 15, 2029 (interview ~Jan–Feb 2029, enroll Mar 2029). Apply HM Deutschlandstipendium late Apr – mid-May 2029."
-          }
-        ]
-      },
-      {
-        id: "phase-6",
-        eyebrow: "PHASE 6 // JUL – SEP 2028 (WISE) · FEB – MAR 2029 (SOSE)",
-        title: "Enrollment, Finance, Housing, Visa & Enrolled Scholarships",
-        defaultOpen: false,
-        tasks: [
-          {
-            id: "p6-finance",
-            title: "Finalize financial proof (DAAD Award Letter OR €11,904 Sperrkonto)",
-            detail: "If enrolling in BW (€1,500/sem) or Munich (€700/sem), request LHGebG / § 8 tuition exemption with DAAD letter or add tuition proof."
-          },
-          {
-            id: "p6-housing",
-            title: "Apply to Studierendenwerk dorms immediately upon admission",
-            detail: "Dorm waitlists move slowly — apply the same week your Zulassungsbescheid arrives."
-          },
-          {
-            id: "p6-visa-enroll",
-            title: "Arrange health insurance (~€140–€145/mo), German student visa & enrollment",
-            detail: "Pay semester contribution (€97–€460), enroll (Immatrikulation), and track post-enrollment Deutschlandstipendium calls: HAW (Dec 1–31, 2028), Weimar (Nov/Dec 2028 – Jan 15, 2029), HM (late Apr – mid-May 2029)."
-          }
-        ]
-      }
-    ],
-    calendar: [
-      {
-        date: "Q2 2027 (CHECK LIVE)",
-        level: "early",
-        action: "DAAD publishes exact Autumn 2027 deadline for Vietnam (for Oct 2028 start) on daad.de. Finish APS & German C1 by Sep 2027.",
-        schools: []
-      },
-      {
-        date: "OCT – NOV 2027",
-        level: "urgent",
-        action: "DAAD Study Scholarship (Fine Art, Design, Visual Comm & Film) application + Media Database portfolio upload (for Oct 2028 WiSe 2028/29).",
-        schools: []
-      },
-      {
-        date: "JAN – EARLY FEB 2028",
-        level: "early",
-        action: "Submit uni-assist VPD requests (6–8 wks lead time) + send HfG Gmünd docs to Studienkolleg Konstanz.",
-        schools: [
-          { id: "tha-augsburg", label: "TH Augsburg" },
-          { id: "haw-hamburg", label: "HAW Hamburg" },
-          { id: "hfg-schwaebisch-gmuend", label: "HfG Gmünd" }
-        ]
-      },
-      {
-        date: "JAN 1 – MAR 15, 2028",
-        level: "urgent",
-        action: "HS Hannover international deadline (5 weeks earlier than domestic April 19, 2028!).",
-        schools: [{ id: "hs-hannover", label: "HS Hannover" }]
-      },
-      {
-        date: "MID-FEB – MAR 31, 2028",
-        level: "urgent",
-        action: "Bauhaus Weimar (CampusPortal + uni-assist) & KISD uni-assist academic submission. HSBI Studienfonds OWL Deutschlandstipendium opens Mar 15 – May 5, 2028.",
-        schools: [
-          { id: "bauhaus-weimar", label: "Bauhaus Weimar" },
-          { id: "th-koeln-kisd", label: "TH Köln (KISD)" },
-          { id: "hsbi-bielefeld", label: "HSBI (Stipendium)" }
-        ]
-      },
-      {
-        date: "MAR 5 – APR 15, 2028",
-        level: "urgent",
-        action: "TH Augsburg Stage 1 upload (VPD + Portfolio + CV + Letter of Application).",
-        schools: [{ id: "tha-augsburg", label: "TH Augsburg" }]
-      },
-      {
-        date: "APR 15 – APR 30, 2028",
-        level: "urgent",
-        action: "Pforzheim MACD hard cut-off across 2 portals (desktop) & KISD CaMS portfolio upload (~Apr 30, 2028).",
-        schools: [
-          { id: "hs-pforzheim", courseIndex: 0, label: "Pforzheim MACD" },
-          { id: "th-koeln-kisd", label: "TH Köln (KISD)" }
-        ]
-      },
-      {
-        date: "MAY 2028 (~EARLY MAY & MAY 15)",
-        level: "early",
-        action: "HAW Hamburg Step 1 portfolio (~early May 2028, TBD; 2027 ref: May 4) & HfG Gmünd WiSe 2028/29 deadline (May 15, 2028). Check HsH/Pforzheim/HfG/THA Deutschlandstipendium calls (Spring–Jun 2028, TBD).",
-        schools: [
-          { id: "haw-hamburg", label: "HAW Hamburg" },
-          { id: "hfg-schwaebisch-gmuend", label: "HfG Gmünd" }
-        ]
-      },
-      {
-        date: "JUN 1 – JUL 15, 2028 & JUL 2028",
-        level: "normal",
-        action: "HAW Interviews (~early Jun, TBD), Pforzheim MCM & HSBI Step 1 Reg (Jun 15), myHAW & HSBI Step 2 (Jul 15), THA Colloquium (Jul 2028).",
-        schools: [
-          { id: "hs-pforzheim", courseIndex: 1, label: "Pforzheim MCM" },
-          { id: "hsbi-bielefeld", label: "HSBI Bielefeld" },
-          { id: "haw-hamburg", label: "HAW Hamburg" },
-          { id: "tha-augsburg", label: "TH Augsburg" }
-        ]
-      },
-      {
-        date: "MID-AUG – SEP 2028",
-        level: "normal",
-        action: "TH Köln Deutschlandstipendium (~Mid-Aug – Mid-Sep 2028, TBD). WiSe 2028/29 enrollment, visa & relocation for Oct 2028!",
-        schools: [{ id: "th-koeln-kisd", label: "TH Köln (KISD)" }]
-      },
-      {
-        date: "NOV 15, 2028 – JAN 15, 2029 (SOSE 2029)",
-        level: "urgent",
-        action: "HM München SoSe 2029 (HM Portal + NINE by Jan 15, 2029) + backup SoSe 2029 intakes: HfG Gmünd (Nov 15/18, 2028) & HSBI (Dec 15 / Jan 15). Also enrolled Deutschlandstipendium: HAW (Dec 1–31, 2028) & Weimar (by Jan 15, 2029).",
-        schools: [
-          { id: "hm-muenchen", label: "HM München (SoSe 29)" },
-          { id: "hfg-schwaebisch-gmuend", label: "HfG Gmünd (SoSe 29)" },
-          { id: "hsbi-bielefeld", label: "HSBI (SoSe 29)" }
-        ]
-      },
-      {
-        date: "MAR – MAY 2029 (SOSE 2029 START)",
-        level: "normal",
-        action: "SoSe 2029 classes start (~Mar 2029). Apply HM Deutschlandstipendium (late Apr – mid-May 2029, TBD).",
-        schools: [{ id: "hm-muenchen", label: "HM München" }]
-      }
-    ],
     masterTimeline: [
       {
         id: "block-01",
@@ -450,7 +165,7 @@
         period: "BLOCK 03 // OCT – NOV 2027",
         title: "★ Full Scholarship Wave (DAAD Autumn 2027) & Recommendation Letters",
         priorityBlock: true,
-        defaultOpen: false,
+        defaultOpen: true,
         items: [
           {
             id: "sc-daad-apply",
@@ -493,7 +208,7 @@
         period: "BLOCK 04 // DEC 2027 – FEB 2028",
         title: "German C1 + Digital TestDaF #1, Master Portfolio & Credential Verification",
         priorityBlock: true,
-        defaultOpen: false,
+        defaultOpen: true,
         items: [
           {
             id: "de-c1-drill",
@@ -550,7 +265,7 @@
         period: "BLOCK 05 // MAR – APR 2028",
         title: "★ Core WiSe 2028/29 Submission Sprint (KISD, Weimar, Pforzheim MACD)",
         priorityBlock: true,
-        defaultOpen: false,
+        defaultOpen: true,
         items: [
           {
             id: "p5-hannover",
@@ -618,7 +333,7 @@
         period: "BLOCK 06 // MAY – JUL 2028",
         title: "★ HfG WiSe, ★ Pforzheim MCM, Aptitude Exams, Summer Stipendien & Flight Alerts",
         priorityBlock: false,
-        defaultOpen: false,
+        defaultOpen: true,
         items: [
           {
             id: "p5-haw-port",
@@ -681,7 +396,7 @@
         period: "BLOCK 07 // JUL – SEP 2028",
         title: "★ WiSe 2028/29 Visa (VFS), Dorms, KISD Stipendium & Flight Arrival",
         priorityBlock: true,
-        defaultOpen: false,
+        defaultOpen: true,
         items: [
           {
             id: "visa-wise-fin",
@@ -731,7 +446,7 @@
         period: "BLOCK 08 // OCT 2028 – JAN 2029",
         title: "★ SoSe 2029 Wave (HM München + HfG SoSe) & Enrolled Scholarships",
         priorityBlock: true,
-        defaultOpen: false,
+        defaultOpen: true,
         items: [
           {
             id: "de-sose29",
@@ -802,7 +517,7 @@
         period: "BLOCK 09 // FEB – MAY 2029",
         title: "★ SoSe 2029 Visa, Munich Flight Arrival & HM Deutschlandstipendium",
         priorityBlock: false,
-        defaultOpen: false,
+        defaultOpen: true,
         items: [
           {
             id: "visa-sose-vfs",
